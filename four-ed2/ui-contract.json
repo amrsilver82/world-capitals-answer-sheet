@@ -52,5 +52,11 @@
   "quiz_url_pattern": "https://amrsilver82.github.io/world-capitals-answer-sheet/four-ed2/batchNN.html",
   "report_url_pattern": "https://amrsilver82.github.io/world-capitals-answer-sheet/four-ed2/reports/edition-2/batchNN.html",
   "final_summary_url": "https://amrsilver82.github.io/world-capitals-answer-sheet/four-ed2/reports/edition-2/championship.html",
-  "mandatory_urls": "Every batch review includes exact report URL and next quiz URL, final batch report only (optional championship summary, never next quiz); pending deployment explicitly labelled, source link fallback; verified before presentation."
+  "mandatory_urls": "Every batch review includes exact report URL and next quiz URL, final batch report only (optional championship summary, never next quiz); pending deployment explicitly labelled, source link fallback; verified before presentation.",
+  "flag_policy": "Only exact owner-approved manifest assets; no automatic artwork replacements; permanent review format docs/FLAG_OWNER_APPROVAL_FORMAT.json; owner authorizes launch separately.",
+  "launch_status": "active",
+  "approved_flag_manifest": "flag-assets/APPROVED_MANIFEST.json",
+  "flag_review_url": "https://amrsilver82.github.io/world-capitals-answer-sheet/flag-review/2026-11-30/owner-approval-png.html",
+  "flag_review_image_sheet_url": "https://amrsilver82.github.io/world-capitals-answer-sheet/flag-review/2026-11-30/review-png/all-four-flags.png",
+  "approved_flag_public_manifest": "flag-review/approved-flag-manifest.json"
 }

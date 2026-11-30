@@ -1,0 +1,18 @@
+name: Edition 2 quiz browser check
+on:
+  push:
+    branches: [main]
+    paths: ['four-ed2/**','.github/workflows/four-edition2-browser.yml']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node four-ed2/tools/check-browser.mjs

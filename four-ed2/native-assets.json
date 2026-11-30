@@ -1,67 +1,59 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "engine": "four_v2",
+  "policy": "owner_approved_manifest_only",
+  "manifest": "flag-review/approved-flag-manifest.json",
   "batches": {
     "01": [
       {
         "q": 1,
         "path": "flags/canonical/4802f5fa5ca8.svg",
-        "sha": "4802f5fa5ca851ddd05ff01cbedc43e7c16967df",
-        "viewBox": "0 0 6 3"
+        "sha": "4802f5fa5ca851ddd05ff01cbedc43e7c16967df"
       },
       {
         "q": 2,
-        "path": "flags/canonical/8499213a70b3.svg",
-        "sha": "8499213a70b3d1bdb79d0abee0587b32aa9f3bec",
-        "viewBox": "0 0 1200 600"
+        "path": "flags/canonical/ecd5688c31bd.svg",
+        "sha": "ecd5688c31bd44f497110f9d486e450ec7b405cc"
       },
       {
         "q": 3,
         "path": "flags/canonical/6a288339017b.svg",
-        "sha": "6a288339017b772705a90ccd5d0b76ce89fa3604",
-        "viewBox": "0 0 3600 2400"
+        "sha": "6a288339017b772705a90ccd5d0b76ce89fa3604"
       },
       {
         "q": 4,
         "path": "flags/canonical/727243300cad.svg",
-        "sha": "727243300cad43af3571287dbe15a56a4fd8acb3",
-        "viewBox": "0 0 5 4"
+        "sha": "727243300cad43af3571287dbe15a56a4fd8acb3"
       },
       {
         "q": 5,
         "path": "flags/canonical/712960f498fa.svg",
-        "sha": "712960f498fae8fe79516e57004a847e0190d4bb",
-        "viewBox": "0 0 500 300"
+        "sha": "712960f498fae8fe79516e57004a847e0190d4bb"
       },
       {
         "q": 6,
         "path": "flags/canonical/dbd39d07c88a.svg",
-        "sha": "dbd39d07c88a365c51ba9c7c3a51bef729ba76be",
-        "viewBox": "0 0 1000 600"
+        "sha": "dbd39d07c88a365c51ba9c7c3a51bef729ba76be"
       },
       {
         "q": 7,
         "path": "flags/canonical/b591b73011b9.svg",
-        "sha": "b591b73011b9b2c8e7d786791c6e4ce5accee78b",
-        "viewBox": "0 0 180 120"
+        "sha": "b591b73011b9b2c8e7d786791c6e4ce5accee78b"
       },
       {
         "q": 8,
         "path": "flags/canonical/6b2c6cc3a467.svg",
-        "sha": "6b2c6cc3a4675a8f408a1e0a86beab0ccaac448d",
-        "viewBox": "0 0 500 300"
+        "sha": "6b2c6cc3a4675a8f408a1e0a86beab0ccaac448d"
       },
       {
         "q": 9,
         "path": "flags/canonical/887b061d931f.svg",
-        "sha": "887b061d931ff293faa303ef475d4362339d7003",
-        "viewBox": "-36 -24 72 48"
+        "sha": "887b061d931ff293faa303ef475d4362339d7003"
       },
       {
         "q": 10,
         "path": "flags/canonical/640237947144.svg",
-        "sha": "640237947144bb275420068be112bb73557b1746",
-        "viewBox": "0 0 6 4"
+        "sha": "640237947144bb275420068be112bb73557b1746"
       }
     ]
   }
