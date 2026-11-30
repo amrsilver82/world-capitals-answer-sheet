@@ -1,0 +1,27 @@
+name: Render and browser-test flag review PNGs
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'flag-review/2026-11-30/render-review-png.py'
+permissions:
+  contents: write
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install cairosvg pillow playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python flag-review/2026-11-30/render-review-png.py
+      - name: Commit review files only
+        run: |
+          git config user.name "World Capitals review"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add flag-review/2026-11-30/owner-approval*.html flag-review/2026-11-30/review-png/ flag-review/2026-11-30/png-browser-verification.json
+          git diff --cached --name-only
+          git commit -m "$(TZ=Africa/Cairo date '+%d-%b-%Y %-I:%M %p') — Fix: publish browser-tested PNG flag comparison (AI)"
+          git push origin HEAD:main
