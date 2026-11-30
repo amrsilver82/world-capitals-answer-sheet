@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "engine": "four_v2",
+  "edition": 2,
+  "title": "World Flags + Capitals + Languages + Currencies — Edition 2",
+  "stage": "initial",
+  "preview_only": false,
+  "scoring_enabled": true,
+  "batch": 3,
+  "total_batches": 20,
+  "total_countries": 195,
+  "question_count": 10,
+  "start_question": 21,
+  "end_question": 30,
+  "questions": [
+    {
+      "n": 21,
+      "asset": "./flags/canonical/e11b225a2713.svg"
+    },
+    {
+      "n": 22,
+      "asset": "./flags/canonical/0846724d179a.svg"
+    },
+    {
+      "n": 23,
+      "asset": "./flags/canonical/345a2acbca3b.svg"
+    },
+    {
+      "n": 24,
+      "asset": "./flags/canonical/80060ca58bb7.svg"
+    },
+    {
+      "n": 25,
+      "asset": "./flags/canonical/668eaa13f61f.svg"
+    },
+    {
+      "n": 26,
+      "asset": "./flags/canonical/c9b23b4988b3.svg"
+    },
+    {
+      "n": 27,
+      "asset": "./flags/canonical/ff394c411211.svg"
+    },
+    {
+      "n": 28,
+      "asset": "./flags/canonical/3fa44bd09d3a.svg"
+    },
+    {
+      "n": 29,
+      "asset": "./flags/canonical/a7d52f2cb41c.svg"
+    },
+    {
+      "n": 30,
+      "asset": "./flags/canonical/953646f933ed.svg"
+    }
+  ]
+}
