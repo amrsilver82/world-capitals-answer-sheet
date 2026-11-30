@@ -512,6 +512,10 @@ check((read("currency-only/reports/edition-1/batch20.html").match(/<article clas
 check(read("currency-only/reports/edition-1/batch20.html").includes('href="championship.html"')&&read("currency-only/reports/edition-1/batch20.html").includes("136/194")&&read("currency-only/reports/edition-1/batch20.html").includes("143.5/194"),"Final Batch20 score and summary link");
 check(read("currency-only/reports/edition-1/championship.html").includes("136/194")&&read("currency-only/reports/edition-1/championship.html").includes("143.5/194")&&read("currency-only/reports/edition-1/championship.html").includes("195/195 countries")&&(read("currency-only/reports/edition-1/championship.html").match(/<a href="batch\d\d.html">Batch /g)||[]).length===20,"Final championship summary");
 
+
+check((read("currency-only/reports/edition-1/complete-answer-sheet.html").match(/<tr data-q="/g)||[]).length===390,"Complete answer sheet includes grouped and A-Z references");
+check(read("currency-only/reports/edition-1/championship.html").includes('href="complete-answer-sheet.html"'),"Complete answer sheet linked from summary");
+
 const runner="currency-only/tools/render-report.mjs";
 // ES-module syntax is verified by `node --check currency-only/tools/render-report.mjs` in CI.
 const dir=mkdtempSync(join(tmpdir(),"currency-only-format-"));

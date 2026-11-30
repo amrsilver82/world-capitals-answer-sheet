@@ -19,5 +19,6 @@
   "score_denominator": 194,
   "questions_encountered": 195,
   "current_currencies_only": true,
-  "original_four_category_untouched": true
+  "original_four_category_untouched": true,
+  "complete_answer_sheet": "currency-only/reports/edition-1/complete-answer-sheet.html"
 }
