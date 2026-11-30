@@ -1,0 +1,16 @@
+{
+  "batch": 3,
+  "next_batch": 4,
+  "scoring_commit": "1da5993603aec8f517d36ca465e677ad2a3b175c",
+  "renderer_workflow": 46397328272,
+  "renderer_commit": "756cd6d2c95454cdf87e560017a5c088e06e539e",
+  "report_blob": "dc795490c88626bbd3e6c86f82dbdd9b636de114",
+  "quiz_blob": "8e5f27c508108cd45f5f9b743c06a38ba0ddffcb",
+  "state_blob": "0fb8680e576777bb4fba5198c24aacfb6fa75bba",
+  "flag_and_review_assets_unchanged": true,
+  "first_attempt": 35,
+  "retries": 2,
+  "wrong": 3,
+  "report_url": "https://amrsilver82.github.io/world-capitals-answer-sheet/four-ed2/reports/edition-2/batch03.html",
+  "quiz_url": "https://amrsilver82.github.io/world-capitals-answer-sheet/four-ed2/batch04.html"
+}
