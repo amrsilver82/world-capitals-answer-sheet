@@ -1,0 +1,23 @@
+name: Embed owner flag review images
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'flag-review/2026-11-30/embed-review-images.py'
+permissions:
+  contents: write
+jobs:
+  embed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 flag-review/2026-11-30/embed-review-images.py
+      - name: Commit only review files
+        shell: bash
+        run: |
+          git config user.name "World Capitals review"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add flag-review/2026-11-30/owner-approval.html flag-review/2026-11-30/owner-approval-offline.html flag-review/2026-11-30/owner-approval.json flag-review/2026-11-30/review-only-assets/ flag-review/2026-11-30/embedded-image-verification.json
+          git diff --cached --name-only
+          git commit -m "$(TZ=Africa/Cairo date '+%d-%b-%Y %-I:%M %p') — Audit: embed eight owner-review images only (AI)"
+          git push origin HEAD:main
