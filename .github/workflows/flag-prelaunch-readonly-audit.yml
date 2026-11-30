@@ -1,0 +1,27 @@
+name: Read-only 195 Flag Prelaunch Audit
+on:
+  push:
+    branches: [main]
+    paths: ['flag-review/2026-11-30/**','.github/workflows/flag-prelaunch-readonly-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: hampusborgos/country-flags
+          ref: c09927e63705529bbf59ca6684cd9b23225dddad
+          path: reference
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node flag-review/2026-11-30/audit.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: all-195-flag-audit
+          path: audit-output/

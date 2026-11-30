@@ -1,7 +1,7 @@
 {
   "engine": "four_v2",
   "edition": 2,
-  "status": "batch01_prepared",
+  "status": "halted_prestart_flag_audit",
   "batch": 1,
   "start_question": 1,
   "end_question": 10,
@@ -10,5 +10,7 @@
   "sample": "four-ed2/sample.html",
   "state": "four-ed2/states/ed2-b01-initial.json",
   "completed_questions": 0,
-  "completed_batches": 0
+  "completed_batches": 0,
+  "scoring_enabled": false,
+  "owner_approval_required": true
 }

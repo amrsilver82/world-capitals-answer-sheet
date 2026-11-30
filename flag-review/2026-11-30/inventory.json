@@ -1,0 +1,1375 @@
+{
+  "scope": "All 195 historical flag identities, no new championship order",
+  "source_refs": {
+    "four_edition1": "four/edition1-answer-map.json (completed)",
+    "currency_only": "currency-only/edition1-answer-map.json (completed)",
+    "iso_reference": "flag-audit.json"
+  },
+  "rows": [
+    {
+      "country": "Afghanistan",
+      "code": "af",
+      "four_edition1_asset": "flags/canonical/4dbe4556e12f.svg",
+      "archived_hash": "4dbe4556e12f2040f27e35f423e35a8106b21af9",
+      "currency_only_question": 9
+    },
+    {
+      "country": "Albania",
+      "code": "al",
+      "four_edition1_asset": "flags/canonical/e85d95f0f0a6.svg",
+      "archived_hash": "e85d95f0f0a67d3d2fdd828c289a1c80210e7022",
+      "currency_only_question": 1
+    },
+    {
+      "country": "Algeria",
+      "code": "dz",
+      "four_edition1_asset": "flags/canonical/5ff29a74a00b.svg",
+      "archived_hash": "5ff29a74a00be5f65b5219b35ca6caaa6399e87f",
+      "currency_only_question": 138
+    },
+    {
+      "country": "Andorra",
+      "code": "ad",
+      "four_edition1_asset": "flags/canonical/199ff198e7e4.svg",
+      "archived_hash": "199ff198e7e4a1f542de9606e0832998cbc82f7e",
+      "currency_only_question": 26
+    },
+    {
+      "country": "Angola",
+      "code": "ao",
+      "four_edition1_asset": "flags/canonical/b73b1ec5e450.svg",
+      "archived_hash": "b73b1ec5e45073af6e4d854881b9821bf83ffd83",
+      "currency_only_question": 179
+    },
+    {
+      "country": "Antigua and Barbuda",
+      "code": "ag",
+      "four_edition1_asset": "flags/canonical/243c3d8f9e78.svg",
+      "archived_hash": "243c3d8f9e7896433ad3795af3c43dcd1cf531ae",
+      "currency_only_question": 95
+    },
+    {
+      "country": "Argentina",
+      "code": "ar",
+      "four_edition1_asset": "flags/canonical/c753da103f3c.svg",
+      "archived_hash": "c753da103f3ceae0a975b6eda70c2776f7467c5f",
+      "currency_only_question": 5
+    },
+    {
+      "country": "Armenia",
+      "code": "am",
+      "four_edition1_asset": "flags/canonical/99fa4dc5979a.svg",
+      "archived_hash": "99fa4dc5979a45b249ca805c2a43d3a8c74841d2",
+      "currency_only_question": 56
+    },
+    {
+      "country": "Australia",
+      "code": "au",
+      "four_edition1_asset": "flags/canonical/96e80768bb70.svg",
+      "archived_hash": "96e80768bb7084e490fd34ad626f40d5cea1ac7b",
+      "currency_only_question": 14
+    },
+    {
+      "country": "Austria",
+      "code": "at",
+      "four_edition1_asset": "flags/canonical/9d2775c08328.svg",
+      "archived_hash": "9d2775c083280e98bcaa0fc8e136ebaef5984bf8",
+      "currency_only_question": 156
+    },
+    {
+      "country": "Azerbaijan",
+      "code": "az",
+      "four_edition1_asset": "flags/canonical/35575221104f.svg",
+      "archived_hash": "35575221104fccb01c19318bdb15b6247a4108d4",
+      "currency_only_question": 126
+    },
+    {
+      "country": "Bahamas",
+      "code": "bs",
+      "four_edition1_asset": "flags/canonical/5cc918e5ad40.svg",
+      "archived_hash": "5cc918e5ad40ee0af8f8d819ca3666f0e7026530",
+      "currency_only_question": 20
+    },
+    {
+      "country": "Bahrain",
+      "code": "bh",
+      "four_edition1_asset": "flags/canonical/7a2ea549b63f.svg",
+      "archived_hash": "7a2ea549b63f576052adc45e20e5970921c5b870",
+      "currency_only_question": 69
+    },
+    {
+      "country": "Bangladesh",
+      "code": "bd",
+      "four_edition1_asset": "flags/canonical/16b794debd08.svg",
+      "archived_hash": "16b794debd08294403b4e61c61a17ae02bfa0a44",
+      "currency_only_question": 72
+    },
+    {
+      "country": "Barbados",
+      "code": "bb",
+      "four_edition1_asset": "flags/canonical/cecd5cc33439.svg",
+      "archived_hash": "cecd5cc33439f864474458956b5efb1dcc0fe6d3",
+      "currency_only_question": 121
+    },
+    {
+      "country": "Belarus",
+      "code": "by",
+      "four_edition1_asset": "flags/canonical/948784ff1707.svg",
+      "archived_hash": "948784ff17075fee77bd5abd4ae862f7bf9d0026",
+      "currency_only_question": 170
+    },
+    {
+      "country": "Belgium",
+      "code": "be",
+      "four_edition1_asset": "flags/canonical/ac706a0b5a14.svg",
+      "archived_hash": "ac706a0b5a148cb20a1bdecb79bb709d20455fa3",
+      "currency_only_question": 145
+    },
+    {
+      "country": "Belize",
+      "code": "bz",
+      "four_edition1_asset": "flags/canonical/d81b16c23d44.svg",
+      "archived_hash": "d81b16c23d446934aa0876086d8b1abeea833f9c",
+      "currency_only_question": 60
+    },
+    {
+      "country": "Benin",
+      "code": "bj",
+      "four_edition1_asset": "flags/canonical/0846724d179a.svg",
+      "archived_hash": "0846724d179abc3f815246236d220f6f43b9bd1a",
+      "currency_only_question": 2
+    },
+    {
+      "country": "Bhutan",
+      "code": "bt",
+      "four_edition1_asset": "flags/canonical/20aef3a63b4d.svg",
+      "archived_hash": "20aef3a63b4dcbe769cc63bfc13c152df4102b4d",
+      "currency_only_question": 89
+    },
+    {
+      "country": "Bolivia",
+      "code": "bo",
+      "four_edition1_asset": "flags/canonical/7658e3f6c26d.svg",
+      "archived_hash": "7658e3f6c26dcb342aa0b8dc6664ebab386fb30e",
+      "currency_only_question": 92
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "code": "ba",
+      "four_edition1_asset": "flags/canonical/93bd9cf93784.svg",
+      "archived_hash": "93bd9cf9378475a443d6f29b0708e932a685ae22",
+      "currency_only_question": 80
+    },
+    {
+      "country": "Botswana",
+      "code": "bw",
+      "four_edition1_asset": "flags/canonical/3435608d6c0d.svg",
+      "archived_hash": "3435608d6c0daa48ae4a042eee336f58b9886bb9",
+      "currency_only_question": 47
+    },
+    {
+      "country": "Brazil",
+      "code": "br",
+      "four_edition1_asset": "flags/canonical/719a763caaf7.svg",
+      "archived_hash": "719a763caaf7cc2b1809fe05b5f06e5f12e47393",
+      "currency_only_question": 142
+    },
+    {
+      "country": "Brunei",
+      "code": "bn",
+      "four_edition1_asset": "flags/canonical/f544c25e2272.svg",
+      "archived_hash": "f544c25e22728dc40004e88a009a49b8ab2a5118",
+      "currency_only_question": 141
+    },
+    {
+      "country": "Bulgaria",
+      "code": "bg",
+      "four_edition1_asset": "flags/canonical/af2d0d07c31e.svg",
+      "archived_hash": "af2d0d07c31e24fabc76bc7df026cfa046ac682e",
+      "currency_only_question": 183
+    },
+    {
+      "country": "Burkina Faso",
+      "code": "bf",
+      "four_edition1_asset": "flags/canonical/471382258410.svg",
+      "archived_hash": "471382258410ebcce7b5de4243c6fcc3dfe783b9",
+      "currency_only_question": 46
+    },
+    {
+      "country": "Burundi",
+      "code": "bi",
+      "four_edition1_asset": "flags/canonical/a4434a955fbc.svg",
+      "archived_hash": "a4434a955fbcdb15e1b297cc46d884bc85cdec6c",
+      "currency_only_question": 100
+    },
+    {
+      "country": "Cabo Verde",
+      "code": "cv",
+      "four_edition1_asset": "flags/canonical/aec8994902cc.svg",
+      "archived_hash": "aec8994902cc9f6db819856d61d54d2ff4c9cc93",
+      "currency_only_question": 18
+    },
+    {
+      "country": "Cambodia",
+      "code": "kh",
+      "four_edition1_asset": "flags/canonical/a7d52f2cb41c.svg",
+      "archived_hash": "a7d52f2cb41c6b5c83316cdb0c672adf01c44d10",
+      "currency_only_question": 51
+    },
+    {
+      "country": "Cameroon",
+      "code": "cm",
+      "four_edition1_asset": "flags/canonical/70adc8b6818f.svg",
+      "archived_hash": "70adc8b6818f844e2015f0b76953d4519de585fa",
+      "currency_only_question": 127
+    },
+    {
+      "country": "Canada",
+      "code": "ca",
+      "four_edition1_asset": "flags/canonical/c9b23b4988b3.svg",
+      "archived_hash": "c9b23b4988b326e10be7508e91919fd1d29ec852",
+      "currency_only_question": 22
+    },
+    {
+      "country": "Central African Republic",
+      "code": "cf",
+      "four_edition1_asset": "flags/canonical/a6cd3670f272.svg",
+      "archived_hash": "a6cd3670f27279db2138f14ab185f1ac44ed3c64",
+      "currency_only_question": 21
+    },
+    {
+      "country": "Chad",
+      "code": "td",
+      "four_edition1_asset": "flags/canonical/fa3bd927c158.svg",
+      "archived_hash": "fa3bd927c1580108677d5936898ebd9d87737d09",
+      "currency_only_question": 84
+    },
+    {
+      "country": "Chile",
+      "code": "cl",
+      "four_edition1_asset": "flags/canonical/5b3c72fa7c26.svg",
+      "archived_hash": "5b3c72fa7c26f80593b0757227deb9c4b77bdf34",
+      "currency_only_question": 152
+    },
+    {
+      "country": "China",
+      "code": "cn",
+      "four_edition1_asset": "flags/canonical/10d3489a0e60.svg",
+      "archived_hash": "10d3489a0e60176c4db839ad958facf76717cbd1",
+      "currency_only_question": 101
+    },
+    {
+      "country": "Colombia",
+      "code": "co",
+      "four_edition1_asset": "flags/canonical/ebd0a0fb2d4b.svg",
+      "archived_hash": "ebd0a0fb2d4b374a6e3f6722436bd54ea89e0520",
+      "currency_only_question": 13
+    },
+    {
+      "country": "Comoros",
+      "code": "km",
+      "four_edition1_asset": "flags/canonical/414d65e47fd1.svg",
+      "archived_hash": "414d65e47fd1c921cb6cbf9c352c3b655a148576",
+      "currency_only_question": 178
+    },
+    {
+      "country": "Costa Rica",
+      "code": "cr",
+      "four_edition1_asset": "flags/canonical/5a409eebb25d.svg",
+      "archived_hash": "5a409eebb25d8b72ff39b435bda8c22b6c0115e1",
+      "currency_only_question": 119
+    },
+    {
+      "country": "Côte d'Ivoire",
+      "code": "ci",
+      "four_edition1_asset": "flags/canonical/e400f0c1cd40.svg",
+      "archived_hash": "e400f0c1cd408e21b0f09efd8bcb98b5e0866536",
+      "currency_only_question": 31
+    },
+    {
+      "country": "Croatia",
+      "code": "hr",
+      "four_edition1_asset": "flags/canonical/dde825c30a92.svg",
+      "archived_hash": "dde825c30a9231c3f31fe9e70ed0e8971a2abd2a",
+      "currency_only_question": 15
+    },
+    {
+      "country": "Cuba",
+      "code": "cu",
+      "four_edition1_asset": "flags/canonical/053c9ee3a029.svg",
+      "archived_hash": "053c9ee3a0296e8594867aaea12b229ad609d0ee",
+      "currency_only_question": 87
+    },
+    {
+      "country": "Cyprus",
+      "code": "cy",
+      "four_edition1_asset": "flags/canonical/ee4b0c78c285.svg",
+      "archived_hash": "ee4b0c78c285555b9e011ebb0356956bf10e97c3",
+      "currency_only_question": 97
+    },
+    {
+      "country": "Czech Republic",
+      "code": "cz",
+      "four_edition1_asset": "flags/canonical/7913de3895e8.svg",
+      "archived_hash": "7913de3895e8c149a00419187aa0fee16fd0325e",
+      "currency_only_question": 102
+    },
+    {
+      "country": "Democratic Republic of the Congo",
+      "code": "cd",
+      "four_edition1_asset": "flags/canonical/b9cf52894137.svg",
+      "archived_hash": "b9cf528941371b9cc973bdc5de2bb02425fefad1",
+      "currency_only_question": 65
+    },
+    {
+      "country": "Denmark",
+      "code": "dk",
+      "four_edition1_asset": "flags/canonical/563277f81d90.svg",
+      "archived_hash": "563277f81d904ddf48573466c018c914d693bf6a",
+      "currency_only_question": 188
+    },
+    {
+      "country": "Djibouti",
+      "code": "dj",
+      "four_edition1_asset": "flags/canonical/9b00a8205662.svg",
+      "archived_hash": "9b00a82056625e86235dc988080d3c142f9dbcca",
+      "currency_only_question": 53
+    },
+    {
+      "country": "Dominica",
+      "code": "dm",
+      "four_edition1_asset": "flags/canonical/5aa9cea5f519.svg",
+      "archived_hash": "5aa9cea5f51961a50d4bfdb1a4be4280326d3edd",
+      "currency_only_question": 125
+    },
+    {
+      "country": "Dominican Republic",
+      "code": "do",
+      "four_edition1_asset": "flags/canonical/6de2b268d034.svg",
+      "archived_hash": "6de2b268d034a30afb3322b61b088df98101b71f",
+      "currency_only_question": 155
+    },
+    {
+      "country": "Ecuador",
+      "code": "ec",
+      "four_edition1_asset": "flags/canonical/88c50bf61656.svg",
+      "archived_hash": "88c50bf616564c5ed2d5d895572d4f54fcc9b29b",
+      "currency_only_question": 8
+    },
+    {
+      "country": "Egypt",
+      "code": "eg",
+      "four_edition1_asset": "flags/canonical/88e32b3ae666.svg",
+      "archived_hash": "88e32b3ae6666464a0a5b4e3303430af481afcf5",
+      "currency_only_question": 6
+    },
+    {
+      "country": "El Salvador",
+      "code": "sv",
+      "four_edition1_asset": "flags/canonical/cbc674a6e7c4.svg",
+      "archived_hash": "cbc674a6e7c4ec288026a85d06876121ce0e69a4",
+      "currency_only_question": 131
+    },
+    {
+      "country": "Equatorial Guinea",
+      "code": "gq",
+      "four_edition1_asset": "flags/canonical/64c8eb220a30.svg",
+      "archived_hash": "64c8eb220a3049dc6162cc4298a06154dfaddd1b",
+      "currency_only_question": 71
+    },
+    {
+      "country": "Eritrea",
+      "code": "er",
+      "four_edition1_asset": "flags/canonical/48a13b47fe6a.svg",
+      "archived_hash": "48a13b47fe6ab02a2e21693e8c5b2d2baaa2ce89",
+      "currency_only_question": 107
+    },
+    {
+      "country": "Estonia",
+      "code": "ee",
+      "four_edition1_asset": "flags/canonical/8b98c2c429bc.svg",
+      "archived_hash": "8b98c2c429bc94f6adca7aa099a18b8ab1b8fdd3",
+      "currency_only_question": 133
+    },
+    {
+      "country": "Eswatini",
+      "code": "sz",
+      "four_edition1_asset": "flags/canonical/eb538e447635.svg",
+      "archived_hash": "eb538e4476350ce9984091c289c44b5cc68b2742",
+      "currency_only_question": 144
+    },
+    {
+      "country": "Ethiopia",
+      "code": "et",
+      "four_edition1_asset": "flags/canonical/3f99be486098.svg",
+      "archived_hash": "3f99be486098d390a8a93ff6ffc05697baef4d15",
+      "currency_only_question": 64
+    },
+    {
+      "country": "Fiji",
+      "code": "fj",
+      "four_edition1_asset": "flags/canonical/332ae61d0b8a.svg",
+      "archived_hash": "332ae61d0b8a0ed313c3236f07884154f0e58a17",
+      "currency_only_question": 83
+    },
+    {
+      "country": "Finland",
+      "code": "fi",
+      "four_edition1_asset": "flags/canonical/470be2d07c9d.svg",
+      "archived_hash": "470be2d07c9df2cbedfde2f27fa42cb3a59d3657",
+      "currency_only_question": 160
+    },
+    {
+      "country": "France",
+      "code": "fr",
+      "four_edition1_asset": "flags/canonical/e682b9002021.svg",
+      "archived_hash": "e682b90020218ddd39df6f81497f14b04bdacbda",
+      "currency_only_question": 128
+    },
+    {
+      "country": "Gabon",
+      "code": "ga",
+      "four_edition1_asset": "flags/canonical/76edab429c29.svg",
+      "archived_hash": "76edab429c29ee1818c8451da065df5cdd822cb1",
+      "currency_only_question": 166
+    },
+    {
+      "country": "Gambia",
+      "code": "gm",
+      "four_edition1_asset": "flags/canonical/8fe9d669204c.svg",
+      "archived_hash": "8fe9d669204c288298d69d08ab52e3739632fbeb",
+      "currency_only_question": 81
+    },
+    {
+      "country": "Georgia",
+      "code": "ge",
+      "four_edition1_asset": "flags/canonical/ab08a9ab4234.svg",
+      "archived_hash": "ab08a9ab4234ea1fb156a10c495984d4d5022ae2",
+      "currency_only_question": 75
+    },
+    {
+      "country": "Germany",
+      "code": "de",
+      "four_edition1_asset": "flags/canonical/71aa2d2c30f5.svg",
+      "archived_hash": "71aa2d2c30f576d3577b5c93c7cc2cc9de740da7",
+      "currency_only_question": 88
+    },
+    {
+      "country": "Ghana",
+      "code": "gh",
+      "four_edition1_asset": "flags/canonical/5c3e3e69abef.svg",
+      "archived_hash": "5c3e3e69abef991bccb41ccb60a9e1a3023dc574",
+      "currency_only_question": 129
+    },
+    {
+      "country": "Greece",
+      "code": "gr",
+      "four_edition1_asset": "flags/canonical/599741eec82f.svg",
+      "archived_hash": "599741eec82f5c8729cfa503f552c9f781f5625b",
+      "currency_only_question": 165
+    },
+    {
+      "country": "Grenada",
+      "code": "gd",
+      "four_edition1_asset": "flags/canonical/b3d250db99cf.svg",
+      "archived_hash": "b3d250db99cfe301aab188101366873457c810e5",
+      "currency_only_question": 132
+    },
+    {
+      "country": "Guatemala",
+      "code": "gt",
+      "four_edition1_asset": "flags/canonical/7df9df579267.svg",
+      "archived_hash": "7df9df57926714b70be3d47e81b2d13b150834ba",
+      "currency_only_question": 153
+    },
+    {
+      "country": "Guinea",
+      "code": "gn",
+      "four_edition1_asset": "flags/canonical/40d6ad4f03db.svg",
+      "archived_hash": "40d6ad4f03dbd66bd713bad8595fb88dc0d55d73",
+      "currency_only_question": 151
+    },
+    {
+      "country": "Guinea-Bissau",
+      "code": "gw",
+      "four_edition1_asset": "flags/canonical/d470bac9f71b.svg",
+      "archived_hash": "d470bac9f71b82867e76cdb528c0c2808307df94",
+      "currency_only_question": 120
+    },
+    {
+      "country": "Guyana",
+      "code": "gy",
+      "four_edition1_asset": "flags/canonical/569fb562759e.svg",
+      "archived_hash": "569fb562759edd11a7ba270c83c752f03be5c042",
+      "currency_only_question": 118
+    },
+    {
+      "country": "Haiti",
+      "code": "ht",
+      "four_edition1_asset": "flags/canonical/8e8efc46b9a9.svg",
+      "archived_hash": "8e8efc46b9a9a5418d40e3ba2d31f7a277e4e431",
+      "currency_only_question": 115
+    },
+    {
+      "country": "Honduras",
+      "code": "hn",
+      "four_edition1_asset": "flags/canonical/11fde67db930.svg",
+      "archived_hash": "11fde67db930e5cfeae9fc1ba2865b1e91a825e5",
+      "currency_only_question": 34
+    },
+    {
+      "country": "Hungary",
+      "code": "hu",
+      "four_edition1_asset": "flags/canonical/24fbfb965888.svg",
+      "archived_hash": "24fbfb965888e2c2f66899dd89942f2e47ca5187",
+      "currency_only_question": 111
+    },
+    {
+      "country": "Iceland",
+      "code": "is",
+      "four_edition1_asset": "flags/canonical/a6588afaefd0.svg",
+      "archived_hash": "a6588afaefd01855a9e5587e0fb52737e03c50bd",
+      "currency_only_question": 103
+    },
+    {
+      "country": "India",
+      "code": "in",
+      "four_edition1_asset": "flags/canonical/bc47d74911bb.svg",
+      "archived_hash": "bc47d74911bb32886aa9c611feb36e6fc54ff850",
+      "currency_only_question": 73
+    },
+    {
+      "country": "Indonesia",
+      "code": "id",
+      "four_edition1_asset": "flags/canonical/3b7c8fcfd965.svg",
+      "archived_hash": "3b7c8fcfd96578480474bf942e1a0adb604dde0f",
+      "currency_only_question": 57
+    },
+    {
+      "country": "Iran",
+      "code": "ir",
+      "four_edition1_asset": "flags/canonical/8c6d51621699.svg",
+      "archived_hash": "8c6d516216991dea851ae9c2be9e65cd86d8783a",
+      "currency_only_question": 176
+    },
+    {
+      "country": "Iraq",
+      "code": "iq",
+      "four_edition1_asset": "flags/canonical/804451474adb.svg",
+      "archived_hash": "804451474adb04b36660de45e082b6c758f8b7b5",
+      "currency_only_question": 177
+    },
+    {
+      "country": "Ireland",
+      "code": "ie",
+      "four_edition1_asset": "flags/canonical/049be14de14f.svg",
+      "archived_hash": "049be14de14f4f67419f3c5e2f0c5d022b74ca39",
+      "currency_only_question": 146
+    },
+    {
+      "country": "Israel",
+      "code": "il",
+      "four_edition1_asset": "flags/canonical/f43be7e8ed7a.svg",
+      "archived_hash": "f43be7e8ed7ae29d324f7f1aa0d46528e2a5c3af",
+      "currency_only_question": 104
+    },
+    {
+      "country": "Italy",
+      "code": "it",
+      "four_edition1_asset": "flags/canonical/20a8bfdcc802.svg",
+      "archived_hash": "20a8bfdcc802296c682866e18c41a74fbaa702fd",
+      "currency_only_question": 7
+    },
+    {
+      "country": "Jamaica",
+      "code": "jm",
+      "four_edition1_asset": "flags/canonical/269df0383684.svg",
+      "archived_hash": "269df03836848d552789f9ea6a35ef0993694778",
+      "currency_only_question": 105
+    },
+    {
+      "country": "Japan",
+      "code": "jp",
+      "four_edition1_asset": "flags/canonical/cc1c181ce9b2.svg",
+      "archived_hash": "cc1c181ce9b2c22b5d29d04d7858d4d6ed0c878c",
+      "currency_only_question": 68
+    },
+    {
+      "country": "Jordan",
+      "code": "jo",
+      "four_edition1_asset": "flags/canonical/d6f927d44f21.svg",
+      "archived_hash": "d6f927d44f21a21f3c6c23e67fbe144541d5ba66",
+      "currency_only_question": 96
+    },
+    {
+      "country": "Kazakhstan",
+      "code": "kz",
+      "four_edition1_asset": "flags/canonical/2fac45bda64a.svg",
+      "archived_hash": "2fac45bda64a3d840bf898708340cc6ee0d382be",
+      "currency_only_question": 167
+    },
+    {
+      "country": "Kenya",
+      "code": "ke",
+      "four_edition1_asset": "flags/canonical/3a67ca3ccd48.svg",
+      "archived_hash": "3a67ca3ccd48b1e0fe01fd4741711d462395006d",
+      "currency_only_question": 124
+    },
+    {
+      "country": "Kiribati",
+      "code": "ki",
+      "four_edition1_asset": "flags/canonical/fda03f37beec.svg",
+      "archived_hash": "fda03f37beec39c99a7ad182be4e15688a878cc2",
+      "currency_only_question": 109
+    },
+    {
+      "country": "Kuwait",
+      "code": "kw",
+      "four_edition1_asset": "flags/canonical/3dd89e9962e6.svg",
+      "archived_hash": "3dd89e9962e65164e4ed41a305f71a1afe027085",
+      "currency_only_question": 70
+    },
+    {
+      "country": "Kyrgyzstan",
+      "code": "kg",
+      "four_edition1_asset": "flags/canonical/e26db95356b6.svg",
+      "archived_hash": "e26db95356b64999faa48d6b5fca6d8742e7d512",
+      "currency_only_question": 39
+    },
+    {
+      "country": "Laos",
+      "code": "la",
+      "four_edition1_asset": "flags/canonical/6aea6b72b405.svg",
+      "archived_hash": "6aea6b72b4050a3e7bf89f4dd545fdb67ef334f4",
+      "currency_only_question": 85
+    },
+    {
+      "country": "Latvia",
+      "code": "lv",
+      "four_edition1_asset": "flags/canonical/f6dececab891.svg",
+      "archived_hash": "f6dececab891bd3420112183dbec9ee866ad3a1b",
+      "currency_only_question": 186
+    },
+    {
+      "country": "Lebanon",
+      "code": "lb",
+      "four_edition1_asset": "flags/canonical/bde2581d2b1e.svg",
+      "archived_hash": "bde2581d2b1eb934cf913c203969f7f2b0f8ca8a",
+      "currency_only_question": 98
+    },
+    {
+      "country": "Lesotho",
+      "code": "ls",
+      "four_edition1_asset": "flags/canonical/a7c01a98ffc7.svg",
+      "archived_hash": "a7c01a98ffc7cac85a3db0ca42fc8297d7642273",
+      "currency_only_question": 59
+    },
+    {
+      "country": "Liberia",
+      "code": "lr",
+      "four_edition1_asset": "flags/canonical/e482ab9d749d.svg",
+      "archived_hash": "e482ab9d749d63d64cdf337158a2ead10a235d0a",
+      "currency_only_question": 78
+    },
+    {
+      "country": "Libya",
+      "code": "ly",
+      "four_edition1_asset": "flags/canonical/1eaa51e468b7.svg",
+      "archived_hash": "1eaa51e468b7ed416ae8c332d8310feda761fa41",
+      "currency_only_question": 147
+    },
+    {
+      "country": "Liechtenstein",
+      "code": "li",
+      "four_edition1_asset": "flags/canonical/7a4d183245c9.svg",
+      "archived_hash": "7a4d183245c97fb96d5bd2bb8b0038fc5580ed29",
+      "currency_only_question": 154
+    },
+    {
+      "country": "Lithuania",
+      "code": "lt",
+      "four_edition1_asset": "flags/canonical/90ec5d240e5e.svg",
+      "archived_hash": "90ec5d240e5e324254b093c8ce70f8d046db16f9",
+      "currency_only_question": 175
+    },
+    {
+      "country": "Luxembourg",
+      "code": "lu",
+      "four_edition1_asset": "flags/canonical/cc122068125c.svg",
+      "archived_hash": "cc122068125c02693dee300ebec3909459ac50f7",
+      "currency_only_question": 76
+    },
+    {
+      "country": "Madagascar",
+      "code": "mg",
+      "four_edition1_asset": "flags/canonical/5fa2d2440d5b.svg",
+      "archived_hash": "5fa2d2440d5bfc07bf7863c6c8cbb9648053cc0a",
+      "currency_only_question": 41
+    },
+    {
+      "country": "Malawi",
+      "code": "mw",
+      "four_edition1_asset": "flags/canonical/137ff87893c7.svg",
+      "archived_hash": "137ff87893c77827771b7ec781a1a78a8578a7f0",
+      "currency_only_question": 162
+    },
+    {
+      "country": "Malaysia",
+      "code": "my",
+      "four_edition1_asset": "flags/canonical/115f864d8acf.svg",
+      "archived_hash": "115f864d8acfc6776feb20d64b9bf852cd32e8e0",
+      "currency_only_question": 106
+    },
+    {
+      "country": "Maldives",
+      "code": "mv",
+      "four_edition1_asset": "flags/canonical/10450f984585.svg",
+      "archived_hash": "10450f984585a423ef7cac54c9a3dd2c9d739730",
+      "currency_only_question": 171
+    },
+    {
+      "country": "Mali",
+      "code": "ml",
+      "four_edition1_asset": "flags/canonical/6f6b71695cbb.svg",
+      "archived_hash": "6f6b71695cbb3cb3f00e74d825faf95999fe768e",
+      "currency_only_question": 33
+    },
+    {
+      "country": "Malta",
+      "code": "mt",
+      "four_edition1_asset": "flags/canonical/5d5d7c80af64.svg",
+      "archived_hash": "5d5d7c80af64db922f76fb11e9a6c9398644fdbb",
+      "currency_only_question": 110
+    },
+    {
+      "country": "Marshall Islands",
+      "code": "mh",
+      "four_edition1_asset": "flags/canonical/7b9f49075518.svg",
+      "archived_hash": "7b9f49075518c2ce18925c1a0e4de1b499dfe28b",
+      "currency_only_question": 134
+    },
+    {
+      "country": "Mauritania",
+      "code": "mr",
+      "four_edition1_asset": "flags/canonical/d859972c5d61.svg",
+      "archived_hash": "d859972c5d61e8ec1d2aafb6d510f3518588ad03",
+      "currency_only_question": 66
+    },
+    {
+      "country": "Mauritius",
+      "code": "mu",
+      "four_edition1_asset": "flags/canonical/82d7a3bec553.svg",
+      "archived_hash": "82d7a3bec553cee4d3bb428569c2417a99fb4da7",
+      "currency_only_question": 143
+    },
+    {
+      "country": "Mexico",
+      "code": "mx",
+      "four_edition1_asset": "flags/canonical/e3ec2bc596c0.svg",
+      "archived_hash": "e3ec2bc596c05ef55ee501047b768a1702976e45",
+      "currency_only_question": 50
+    },
+    {
+      "country": "Micronesia",
+      "code": "fm",
+      "four_edition1_asset": "flags/canonical/c1b7c9778436.svg",
+      "archived_hash": "c1b7c9778436ae1880c0f7a6123a723e20297d2d",
+      "currency_only_question": 158
+    },
+    {
+      "country": "Moldova",
+      "code": "md",
+      "four_edition1_asset": "flags/canonical/e9ba506a2ba8.svg",
+      "archived_hash": "e9ba506a2ba85f099e2c11659d90994febde9aac",
+      "currency_only_question": 61
+    },
+    {
+      "country": "Monaco",
+      "code": "mc",
+      "four_edition1_asset": "flags/canonical/9cb6c9e8a0ea.svg",
+      "archived_hash": "9cb6c9e8a0ea73661dd9c0659a475851d1eec291",
+      "currency_only_question": 191
+    },
+    {
+      "country": "Mongolia",
+      "code": "mn",
+      "four_edition1_asset": "flags/canonical/6a38a71fcf6c.svg",
+      "archived_hash": "6a38a71fcf6c712461a5e85f6133bb365ae2a1bb",
+      "currency_only_question": 28
+    },
+    {
+      "country": "Montenegro",
+      "code": "me",
+      "four_edition1_asset": "flags/canonical/297888c7be5f.svg",
+      "archived_hash": "297888c7be5f223629d69c98ac7501043c42bbdf",
+      "currency_only_question": 99
+    },
+    {
+      "country": "Morocco",
+      "code": "ma",
+      "four_edition1_asset": "flags/canonical/7ce56eff707c.svg",
+      "archived_hash": "7ce56eff707c288edbe3071bd8cb495c74dd307c",
+      "currency_only_question": 23
+    },
+    {
+      "country": "Mozambique",
+      "code": "mz",
+      "four_edition1_asset": "flags/canonical/0f94c3a1aaa2.svg",
+      "archived_hash": "0f94c3a1aaa2320e891aa5e92b2c11362c770f47",
+      "currency_only_question": 86
+    },
+    {
+      "country": "Myanmar",
+      "code": "mm",
+      "four_edition1_asset": "flags/canonical/42b4dee2b8cc.svg",
+      "archived_hash": "42b4dee2b8ccb00e6dc5817cae1e73e18d1ab46a",
+      "currency_only_question": 40
+    },
+    {
+      "country": "Namibia",
+      "code": "na",
+      "four_edition1_asset": "flags/canonical/35b9f783e155.svg",
+      "archived_hash": "35b9f783e155a4e380086dc7a8f34ad46f47963d",
+      "currency_only_question": 27
+    },
+    {
+      "country": "Nauru",
+      "code": "nr",
+      "four_edition1_asset": "flags/canonical/ff394c411211.svg",
+      "archived_hash": "ff394c411211b0739c3c0f4bb19a1ea2a369ee36",
+      "currency_only_question": 55
+    },
+    {
+      "country": "Nepal",
+      "code": "np",
+      "four_edition1_asset": "flags/canonical/624285684531.svg",
+      "archived_hash": "624285684531217f6a9e99a98ca756965f4c5251",
+      "currency_only_question": 180
+    },
+    {
+      "country": "Netherlands",
+      "code": "nl",
+      "four_edition1_asset": "flags/canonical/e90f5b03511f.svg",
+      "archived_hash": "e90f5b03511fe47d56930eea41341521579dc8fc",
+      "currency_only_question": 113
+    },
+    {
+      "country": "New Zealand",
+      "code": "nz",
+      "four_edition1_asset": "flags/canonical/935d8a749d94.svg",
+      "archived_hash": "935d8a749d943341ee885010bf1c31bd59809ab3",
+      "currency_only_question": 32
+    },
+    {
+      "country": "Nicaragua",
+      "code": "ni",
+      "four_edition1_asset": "flags/canonical/e4861f5abaaf.svg",
+      "archived_hash": "e4861f5abaaf19c3c45d7df7208381c9beaaba0f",
+      "currency_only_question": 190
+    },
+    {
+      "country": "Niger",
+      "code": "ne",
+      "four_edition1_asset": "flags/canonical/39a82b827744.svg",
+      "archived_hash": "39a82b827744d08b7013215ba2f139c9180d1bf7",
+      "currency_only_question": 4
+    },
+    {
+      "country": "Nigeria",
+      "code": "ng",
+      "four_edition1_asset": "flags/canonical/81eb35f78eb1.svg",
+      "archived_hash": "81eb35f78eb16c26e25ffcb36f9f65720d062b6a",
+      "currency_only_question": 150
+    },
+    {
+      "country": "North Korea",
+      "code": "kp",
+      "four_edition1_asset": "flags/canonical/ad1b713f16ec.svg",
+      "archived_hash": "ad1b713f16ecc8b1bc06a391568ded01f627d73d",
+      "currency_only_question": 11
+    },
+    {
+      "country": "North Macedonia",
+      "code": "mk",
+      "four_edition1_asset": "flags/canonical/4f5cae77ed60.svg",
+      "archived_hash": "4f5cae77ed60b6128d062ab55055290295359b77",
+      "currency_only_question": 139
+    },
+    {
+      "country": "Norway",
+      "code": "no",
+      "four_edition1_asset": "flags/canonical/a5f2a152a932.svg",
+      "archived_hash": "a5f2a152a932b85e30cfc1921325da0e300a75bb",
+      "currency_only_question": 181
+    },
+    {
+      "country": "Oman",
+      "code": "om",
+      "four_edition1_asset": "flags/canonical/4f1461a000c8.svg",
+      "archived_hash": "4f1461a000c837da726a8501670e6dc4aeaabcd1",
+      "currency_only_question": 192
+    },
+    {
+      "country": "Pakistan",
+      "code": "pk",
+      "four_edition1_asset": "flags/canonical/4ddc19f8eaa8.svg",
+      "archived_hash": "4ddc19f8eaa824f521c01437355fc90e14b05d9d",
+      "currency_only_question": 67
+    },
+    {
+      "country": "Palau",
+      "code": "pw",
+      "four_edition1_asset": "flags/canonical/9f89c5f1483c.svg",
+      "archived_hash": "9f89c5f1483ca787a33689352bb9ffdc1f612522",
+      "currency_only_question": 52
+    },
+    {
+      "country": "Palestine",
+      "code": "ps",
+      "four_edition1_asset": "flags/canonical/362d4359ba9e.svg",
+      "archived_hash": "362d4359ba9e4c311c344b30347b150b3e47fc66",
+      "currency_only_question": 24
+    },
+    {
+      "country": "Panama",
+      "code": "pa",
+      "four_edition1_asset": "flags/canonical/9ab733f4b548.svg",
+      "archived_hash": "9ab733f4b548825e3c553d2de4ba7767137b7d6e",
+      "currency_only_question": 122
+    },
+    {
+      "country": "Papua New Guinea",
+      "code": "pg",
+      "four_edition1_asset": "flags/canonical/7b7e77aad4a5.svg",
+      "archived_hash": "7b7e77aad4a512ca0f47d050f6c89d627a47d352",
+      "currency_only_question": 30
+    },
+    {
+      "country": "Paraguay",
+      "code": "py",
+      "four_edition1_asset": "flags/canonical/abccd87994c0.svg",
+      "archived_hash": "abccd87994c05b81c6fa410bc5fa7b9312675127",
+      "currency_only_question": 29
+    },
+    {
+      "country": "Peru",
+      "code": "pe",
+      "four_edition1_asset": "flags/canonical/33e6cfd41781.svg",
+      "archived_hash": "33e6cfd417813982f050488d6256c160185adeaf",
+      "currency_only_question": 185
+    },
+    {
+      "country": "Philippines",
+      "code": "ph",
+      "four_edition1_asset": "flags/canonical/b910e24cd229.svg",
+      "archived_hash": "b910e24cd2292aacdab5731a0ddf17e3f6b42304",
+      "currency_only_question": 35
+    },
+    {
+      "country": "Poland",
+      "code": "pl",
+      "four_edition1_asset": "flags/canonical/42d2b0ce1916.svg",
+      "archived_hash": "42d2b0ce19161bc528e6f20f2d37691c98f8e366",
+      "currency_only_question": 149
+    },
+    {
+      "country": "Portugal",
+      "code": "pt",
+      "four_edition1_asset": "flags/canonical/2767cd4e9faa.svg",
+      "archived_hash": "2767cd4e9faa0beec0593e039b899f78c1831fcb",
+      "currency_only_question": 3
+    },
+    {
+      "country": "Qatar",
+      "code": "qa",
+      "four_edition1_asset": "flags/canonical/901f3fa761a3.svg",
+      "archived_hash": "901f3fa761a3b90598f952e7a321ad71ca7e793d",
+      "currency_only_question": 19
+    },
+    {
+      "country": "Republic of the Congo",
+      "code": "cg",
+      "four_edition1_asset": "flags/canonical/f5a0e42d4595.svg",
+      "archived_hash": "f5a0e42d4595ffca08ac64ab1188221cf01f5ee7",
+      "currency_only_question": 93
+    },
+    {
+      "country": "Romania",
+      "code": "ro",
+      "four_edition1_asset": "flags/canonical/fda0f7bec91d.svg",
+      "archived_hash": "fda0f7bec91d8e31052993b16b794edea4de2f95",
+      "currency_only_question": 161
+    },
+    {
+      "country": "Russia",
+      "code": "ru",
+      "four_edition1_asset": "flags/canonical/cf243011ae99.svg",
+      "archived_hash": "cf243011ae99e45cb43edf4ca6b7c51e08419c4c",
+      "currency_only_question": 91
+    },
+    {
+      "country": "Rwanda",
+      "code": "rw",
+      "four_edition1_asset": "flags/canonical/06e26ae44e4e.svg",
+      "archived_hash": "06e26ae44e4ef16948b32f246c5aafded2982635",
+      "currency_only_question": 159
+    },
+    {
+      "country": "Saint Kitts and Nevis",
+      "code": "kn",
+      "four_edition1_asset": "flags/canonical/47fe64d617ab.svg",
+      "archived_hash": "47fe64d617abeab2d89d61568b8504a6e6dd6102",
+      "currency_only_question": 130
+    },
+    {
+      "country": "Saint Lucia",
+      "code": "lc",
+      "four_edition1_asset": "flags/canonical/bb256541c6ed.svg",
+      "archived_hash": "bb256541c6ed49b0a8d242f323360130a690c2bd",
+      "currency_only_question": 112
+    },
+    {
+      "country": "Saint Vincent and the Grenadines",
+      "code": "vc",
+      "four_edition1_asset": "flags/canonical/f26c2d8da992.svg",
+      "archived_hash": "f26c2d8da992ebd682254ad797e99e5501f148e9",
+      "currency_only_question": 108
+    },
+    {
+      "country": "Samoa",
+      "code": "ws",
+      "four_edition1_asset": "flags/canonical/0e758a7a95c0.svg",
+      "archived_hash": "0e758a7a95c09924056d2b08da60bdb0a25b7b09",
+      "currency_only_question": 193
+    },
+    {
+      "country": "San Marino",
+      "code": "sm",
+      "four_edition1_asset": "flags/canonical/e41d2f776cc9.svg",
+      "archived_hash": "e41d2f776cc9c556b377bea017a3f086afe6e9b5",
+      "currency_only_question": 169
+    },
+    {
+      "country": "Sao Tome and Principe",
+      "code": "st",
+      "four_edition1_asset": "flags/canonical/1294bcb70e87.svg",
+      "archived_hash": "1294bcb70e87ea10a22743d512bce2fa90af3173",
+      "currency_only_question": 62
+    },
+    {
+      "country": "Saudi Arabia",
+      "code": "sa",
+      "four_edition1_asset": "flags/canonical/596cf48bb7b6.svg",
+      "archived_hash": "596cf48bb7b6005ba3fb4da6d9d6ae0b6451fa0b",
+      "currency_only_question": 16
+    },
+    {
+      "country": "Senegal",
+      "code": "sn",
+      "four_edition1_asset": "flags/canonical/7c0673d6d66d.svg",
+      "archived_hash": "7c0673d6d66d4260fd768deb8807b2ac72de7370",
+      "currency_only_question": 37
+    },
+    {
+      "country": "Serbia",
+      "code": "rs",
+      "four_edition1_asset": "flags/canonical/6d4f74d76711.svg",
+      "archived_hash": "6d4f74d7671194c6bcc9ef761f203b23805cace2",
+      "currency_only_question": 77
+    },
+    {
+      "country": "Seychelles",
+      "code": "sc",
+      "four_edition1_asset": "flags/canonical/9a46b369b3ff.svg",
+      "archived_hash": "9a46b369b3ff609b538df0a211e87878b2b92780",
+      "currency_only_question": 94
+    },
+    {
+      "country": "Sierra Leone",
+      "code": "sl",
+      "four_edition1_asset": "flags/canonical/a07baf75b40f.svg",
+      "archived_hash": "a07baf75b40f2cbd4fc060ecf2043590c63146d1",
+      "currency_only_question": 49
+    },
+    {
+      "country": "Singapore",
+      "code": "sg",
+      "four_edition1_asset": "flags/canonical/c4dd4ac9ebe6.svg",
+      "archived_hash": "c4dd4ac9ebe6171235ea7636444265cd2611b9ce",
+      "currency_only_question": 194
+    },
+    {
+      "country": "Slovakia",
+      "code": "sk",
+      "four_edition1_asset": "flags/canonical/676018e6284f.svg",
+      "archived_hash": "676018e6284fcfed6c878552ef1e662fac4395dd",
+      "currency_only_question": 195
+    },
+    {
+      "country": "Slovenia",
+      "code": "si",
+      "four_edition1_asset": "flags/canonical/1bbdd94fd254.svg",
+      "archived_hash": "1bbdd94fd25406e21c452a2a905343f3298672cf",
+      "currency_only_question": 189
+    },
+    {
+      "country": "Solomon Islands",
+      "code": "sb",
+      "four_edition1_asset": "flags/canonical/6066f94cd117.svg",
+      "archived_hash": "6066f94cd1170ea93e50e657c649e1ae75dbeea1",
+      "currency_only_question": 116
+    },
+    {
+      "country": "Somalia",
+      "code": "so",
+      "four_edition1_asset": "flags/canonical/a581ac63cfaf.svg",
+      "archived_hash": "a581ac63cfaf2f58a7b5c685f620188d2c7ce826",
+      "currency_only_question": 164
+    },
+    {
+      "country": "South Africa",
+      "code": "za",
+      "four_edition1_asset": "flags/canonical/d563adb90c0c.svg",
+      "archived_hash": "d563adb90c0c20b32d666b9903b8ad88722f1372",
+      "currency_only_question": 38
+    },
+    {
+      "country": "South Korea",
+      "code": "kr",
+      "four_edition1_asset": "flags/canonical/6947eab2b390.svg",
+      "archived_hash": "6947eab2b3902872175f81d84f6966e170083c0d",
+      "currency_only_question": 36
+    },
+    {
+      "country": "South Sudan",
+      "code": "ss",
+      "four_edition1_asset": "flags/canonical/b257aa0b3e50.svg",
+      "archived_hash": "b257aa0b3e505f31f93446067b59bef8a033c58c",
+      "currency_only_question": 174
+    },
+    {
+      "country": "Spain",
+      "code": "es",
+      "four_edition1_asset": "flags/canonical/a296ebf7e186.svg",
+      "archived_hash": "a296ebf7e186054afaa06f6a27991aa1b569a5a8",
+      "currency_only_question": 148
+    },
+    {
+      "country": "Sri Lanka",
+      "code": "lk",
+      "four_edition1_asset": "flags/canonical/cbd660a54ac6.svg",
+      "archived_hash": "cbd660a54ac609f29fb6433dd3c637dab91c379f",
+      "currency_only_question": 135
+    },
+    {
+      "country": "Sudan",
+      "code": "sd",
+      "four_edition1_asset": "flags/canonical/12818b4110db.svg",
+      "archived_hash": "12818b4110dbe25327131f9ec898aa2e73b85fc6",
+      "currency_only_question": 163
+    },
+    {
+      "country": "Suriname",
+      "code": "sr",
+      "four_edition1_asset": "flags/canonical/5e71c400262b.svg",
+      "archived_hash": "5e71c400262bac42b8f8fdd36c9a789e78c5a13b",
+      "currency_only_question": 43
+    },
+    {
+      "country": "Sweden",
+      "code": "se",
+      "four_edition1_asset": "flags/canonical/8ba745acaf22.svg",
+      "archived_hash": "8ba745acaf2231a519e658852e8ef874dbeb8dc7",
+      "currency_only_question": 25
+    },
+    {
+      "country": "Switzerland",
+      "code": "ch",
+      "four_edition1_asset": "flags/canonical/b42d6709cfaf.svg",
+      "archived_hash": "b42d6709cfaf22e773bc7aa5da7095eff742873e",
+      "currency_only_question": 48
+    },
+    {
+      "country": "Syria",
+      "code": "sy",
+      "four_edition1_asset": "flags/canonical/97c05cfc93b1.svg",
+      "archived_hash": "97c05cfc93b1e68d3336507be6f885a52d353252",
+      "currency_only_question": 123
+    },
+    {
+      "country": "Tajikistan",
+      "code": "tj",
+      "four_edition1_asset": "flags/canonical/f8c9a0371cb0.svg",
+      "archived_hash": "f8c9a0371cb0311a340f5fb9fb327885a01f1851",
+      "currency_only_question": 140
+    },
+    {
+      "country": "Tanzania",
+      "code": "tz",
+      "four_edition1_asset": "flags/canonical/a2cfbca42aa2.svg",
+      "archived_hash": "a2cfbca42aa2695c6a539fef2c4ee5c44f4f2114",
+      "currency_only_question": 82
+    },
+    {
+      "country": "Thailand",
+      "code": "th",
+      "four_edition1_asset": "flags/canonical/1e93a61e95bf.svg",
+      "archived_hash": "1e93a61e95bfe4bd0494ffa27d24dc4fd798eb95",
+      "currency_only_question": 74
+    },
+    {
+      "country": "Timor-Leste",
+      "code": "tl",
+      "four_edition1_asset": "flags/canonical/3d0701a2c8c8.svg",
+      "archived_hash": "3d0701a2c8c8da8ee7b7736c49aa6a551c0d5a93",
+      "currency_only_question": 79
+    },
+    {
+      "country": "Togo",
+      "code": "tg",
+      "four_edition1_asset": "flags/canonical/9d6ea6c5d488.svg",
+      "archived_hash": "9d6ea6c5d4882291e63193b8e878910ef13cf9b7",
+      "currency_only_question": 90
+    },
+    {
+      "country": "Tonga",
+      "code": "to",
+      "four_edition1_asset": "flags/canonical/d0723370668d.svg",
+      "archived_hash": "d0723370668d1322a85a574da2458891c91357ca",
+      "currency_only_question": 114
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "code": "tt",
+      "four_edition1_asset": "flags/canonical/bc24938cf8ea.svg",
+      "archived_hash": "bc24938cf8ead7002e283b29f70b8d34ff5e8607",
+      "currency_only_question": 184
+    },
+    {
+      "country": "Tunisia",
+      "code": "tn",
+      "four_edition1_asset": "flags/canonical/5735c1984de3.svg",
+      "archived_hash": "5735c1984de39c02488cafaebbd34d91f79c93bf",
+      "currency_only_question": 63
+    },
+    {
+      "country": "Turkey",
+      "code": "tr",
+      "four_edition1_asset": "flags/canonical/b96da21f0e98.svg",
+      "archived_hash": "b96da21f0e98bfaeee3312cf938417bdc4ec2639",
+      "currency_only_question": 173
+    },
+    {
+      "country": "Turkmenistan",
+      "code": "tm",
+      "four_edition1_asset": "flags/canonical/4154ed765cfc.svg",
+      "archived_hash": "4154ed765cfc20762704c5b0da3e8c95b36cb75c",
+      "currency_only_question": 157
+    },
+    {
+      "country": "Tuvalu",
+      "code": "tv",
+      "four_edition1_asset": "flags/canonical/675210ec5524.svg",
+      "archived_hash": "675210ec5524a97eb206b674556543d0f37f3c97",
+      "currency_only_question": 182
+    },
+    {
+      "country": "Uganda",
+      "code": "ug",
+      "four_edition1_asset": "flags/canonical/520eee5c7c1f.svg",
+      "archived_hash": "520eee5c7c1f005c971bd114302f9cb0b844e8fa",
+      "currency_only_question": 12
+    },
+    {
+      "country": "Ukraine",
+      "code": "ua",
+      "four_edition1_asset": "flags/canonical/03daa196837a.svg",
+      "archived_hash": "03daa196837a4c6194ee0d015a866943bc859079",
+      "currency_only_question": 42
+    },
+    {
+      "country": "United Arab Emirates",
+      "code": "ae",
+      "four_edition1_asset": "flags/canonical/651ac8523d3d.svg",
+      "archived_hash": "651ac8523d3d933827ccfbdf5dfd598e65bad442",
+      "currency_only_question": 45
+    },
+    {
+      "country": "United Kingdom",
+      "code": "gb",
+      "four_edition1_asset": "flags/canonical/799138319d84.svg",
+      "archived_hash": "799138319d8446a6407a3448185559f20b9e3415",
+      "currency_only_question": 10
+    },
+    {
+      "country": "United States",
+      "code": "us",
+      "four_edition1_asset": "flags/canonical/9cfd0c927f97.svg",
+      "archived_hash": "9cfd0c927f975b7afff364179c2b850e525236c3",
+      "currency_only_question": 117
+    },
+    {
+      "country": "Uruguay",
+      "code": "uy",
+      "four_edition1_asset": "flags/canonical/62c36f8e5e68.svg",
+      "archived_hash": "62c36f8e5e68e03d24497629b1dc34a2955d9985",
+      "currency_only_question": 136
+    },
+    {
+      "country": "Uzbekistan",
+      "code": "uz",
+      "four_edition1_asset": "flags/canonical/0ccca1b1b4aa.svg",
+      "archived_hash": "0ccca1b1b4aa9cfaf14911a49e5a89dfac314d14",
+      "currency_only_question": 17
+    },
+    {
+      "country": "Vanuatu",
+      "code": "vu",
+      "four_edition1_asset": "flags/canonical/326d29e9dc94.svg",
+      "archived_hash": "326d29e9dc9409cd14819613c247f4b52b296168",
+      "currency_only_question": 44
+    },
+    {
+      "country": "Vatican City",
+      "code": "va",
+      "four_edition1_asset": "flags/canonical/3e297d638a94.svg",
+      "archived_hash": "3e297d638a9454bdf57830c6a62c7491305247f8",
+      "currency_only_question": 137
+    },
+    {
+      "country": "Venezuela",
+      "code": "ve",
+      "four_edition1_asset": "flags/canonical/314e7f5f7f53.svg",
+      "archived_hash": "314e7f5f7f53c3f069830afd15ec278b820f00b9",
+      "currency_only_question": 187
+    },
+    {
+      "country": "Vietnam",
+      "code": "vn",
+      "four_edition1_asset": "flags/canonical/7e4bac8f4acf.svg",
+      "archived_hash": "7e4bac8f4acf3a8dc4cda58e9a3696ca65f8e91e",
+      "currency_only_question": 54
+    },
+    {
+      "country": "Yemen",
+      "code": "ye",
+      "four_edition1_asset": "flags/canonical/1c9e6d6392f8.svg",
+      "archived_hash": "1c9e6d6392f8e8824b2822e8a5d1a8a33150c16e",
+      "currency_only_question": 58
+    },
+    {
+      "country": "Zambia",
+      "code": "zm",
+      "four_edition1_asset": "flags/canonical/360f37aa19db.svg",
+      "archived_hash": "360f37aa19db6a0f271ffb24130b4fa836a56c56",
+      "currency_only_question": 168
+    },
+    {
+      "country": "Zimbabwe",
+      "code": "zw",
+      "four_edition1_asset": "flags/canonical/93aac4f6cf2d.svg",
+      "archived_hash": "93aac4f6cf2d11335854da77e992cebb8df50695",
+      "currency_only_question": 172
+    }
+  ]
+}
