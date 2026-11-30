@@ -1,0 +1,28 @@
+name: Render completed Edition 2 release
+on:
+  push:
+    branches: [main]
+    paths: ['four-ed2-release/ed2-b02-event.json']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node four-ed2/tools/render-report.mjs four-ed2-release/ed2-b02-event.json four-ed2/reports/edition-2/batch02.html
+          cp four-ed2-release/ed2-b03-state.json four-ed2/states/ed2-b03-initial.json
+          node four-ed2/tools/build-quiz.mjs four-ed2/states/ed2-b03-initial.json four-ed2/batch03.html
+          node four-ed2-release/finalize-b02.mjs
+          node four-ed2/tools/check-format.mjs
+      - name: Commit generated release
+        run: |
+          git config user.name "World Capitals release"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add four-ed2/reports/edition-2/batch02.html four-ed2/states/ed2-b03-initial.json four-ed2/batch03.html four-ed2/native-assets.json four-ed2/latest.json
+          git commit -m "$(TZ=Africa/Cairo date '+%d-%b-%Y %-I:%M %p') — Data: render Batch 2 report and frozen Batch 3 (AI)"
+          git push origin HEAD:main
