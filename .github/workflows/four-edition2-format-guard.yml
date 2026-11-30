@@ -1,0 +1,16 @@
+name: Four-Category Edition 2 Format Guard
+on:
+  push:
+    branches: [main]
+    paths: ['four-ed2/**','.github/workflows/four-edition2-format-guard.yml']
+  pull_request:
+    paths: ['four-ed2/**','.github/workflows/four-edition2-format-guard.yml']
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check four-ed2/tools/build-quiz.mjs && node --check four-ed2/tools/render-report.mjs && node four-ed2/tools/check-format.mjs

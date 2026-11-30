@@ -1,0 +1,14 @@
+{
+  "engine": "four_v2",
+  "edition": 2,
+  "status": "batch01_prepared",
+  "batch": 1,
+  "start_question": 1,
+  "end_question": 10,
+  "question_count": 10,
+  "quiz": "four-ed2/batch01.html",
+  "sample": "four-ed2/sample.html",
+  "state": "four-ed2/states/ed2-b01-initial.json",
+  "completed_questions": 0,
+  "completed_batches": 0
+}

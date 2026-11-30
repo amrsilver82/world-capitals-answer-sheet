@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "engine": "four_v2",
+  "edition": 2,
+  "title": "World Flags + Capitals + Languages + Currencies — Edition 2",
+  "total_countries": 195,
+  "total_batches": 20,
+  "batch_size": 10,
+  "last_batch_count": 5,
+  "total_components": 780,
+  "language_options": [
+    "English",
+    "French",
+    "Arabic",
+    "Spanish",
+    "Portuguese",
+    "German",
+    "Italian",
+    "Russian"
+  ],
+  "currency_options": [
+    "Dollar",
+    "Euro",
+    "Franc",
+    "Peso",
+    "Pound",
+    "Dinar",
+    "Rupee",
+    "Shilling",
+    "Riyal / Rial",
+    "Krone / Krona"
+  ],
+  "extra_actions": [
+    "Other — type answer",
+    "Clue — request a hint",
+    "Don't know — give up (0 points)"
+  ],
+  "autocomplete": false,
+  "spellcheck": false,
+  "short_and_phonetic_accepted": true,
+  "current_currency_only": true,
+  "capital_policy": "Preserve established historical/alternative and multi-capital acceptance; reveal current official capital; no new strict-capital-only rule without explicit approval.",
+  "language_policy": "One valid language under previous accepted official/national/widely spoken language rules; identical eight-item dropdown; all other valid languages typed via Other.",
+  "scoring": {
+    "independent": 1,
+    "assisted": 0.5,
+    "wrong": 0,
+    "cancelled_excluded": true
+  },
+  "draft": "browser local only",
+  "sample_url": "https://amrsilver82.github.io/world-capitals-answer-sheet/four-ed2/sample.html",
+  "quiz_url_pattern": "https://amrsilver82.github.io/world-capitals-answer-sheet/four-ed2/batchNN.html",
+  "report_url_pattern": "https://amrsilver82.github.io/world-capitals-answer-sheet/four-ed2/reports/edition-2/batchNN.html",
+  "final_summary_url": "https://amrsilver82.github.io/world-capitals-answer-sheet/four-ed2/reports/edition-2/championship.html",
+  "mandatory_urls": "Every batch review includes exact report URL and next quiz URL, final batch report only (optional championship summary, never next quiz); pending deployment explicitly labelled, source link fallback; verified before presentation."
+}
