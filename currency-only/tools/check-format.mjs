@@ -484,6 +484,29 @@ for(let i=0;i<b19Data.length;i++){
 check((read("currency-only/reports/edition-1/batch18.html").match(/<article class="card">/g)||[]).length===10,"Batch18 report cards");
 check(read("currency-only/reports/edition-1/batch18.html").includes('href="../../../currency-only/batch19.html"'),"Batch18 next button");
 
+
+ // Batch20 pinned native flags and immutable direct quiz.
+const b20Data=[["flags/canonical/727243300cad.svg","727243300cad43af3571287dbe15a56a4fd8acb3","mc",1.25],["flags/canonical/8499213a70b3.svg","8499213a70b3d1bdb79d0abee0587b32aa9f3bec","om",2],["flags/canonical/407ace8a6d9d.svg","407ace8a6d9d5fee9418d514a7ddb5da50ce43ca","ws",2],["flags/canonical/a34d2de2ca05.svg","a34d2de2ca05297ab63bd88850dee3501d67a099","sg",1.5],["flags/canonical/fd45b3a861bc.svg","fd45b3a861bcc8145222fd87383119dc98c01674","sk",1.5]];
+const b20Frozen=JSON.parse(read("currency-only/states/ed1-b20-initial-20261130.json"));
+check(b20Frozen.batch===20&&b20Frozen.start_question===191&&b20Frozen.end_question===195&&b20Frozen.question_count===5&&b20Frozen.questions.length===5,"Batch20 range");
+const b20Html=read("currency-only/batch20.html");
+const b20Match=b20Html.match(/<script id="officialBatchState" type="application\/json">([\s\S]*?)<\/script>/);
+check(!!b20Match,"Batch20 embedded state");
+const b20Inline=JSON.parse(b20Match[1]);
+check(JSON.stringify(b20Frozen)===JSON.stringify(b20Inline),"Batch20 direct page state");
+check(b20Inline.questions.every((q,i)=>q.n===191+i&&Object.keys(q).sort().join(",")==="asset,n"),"Batch20 order and no answers");
+check(b20Html.includes('const statePath="currency-only/states/ed1-b20-initial-20261130.json"')&&!b20Html.includes('fetch(url')&&!b20Html.includes("Invalid official pinned batch URL."),"Batch20 direct URL");
+for(let i=0;i<b20Data.length;i++){
+ const [path,sha,code,ratio]=b20Data[i],q=b20Inline.questions[i],svg=read(path);
+ check(q.asset==="./"+path&&gitBlob(svg)===sha,"Batch20 source SHA "+path);
+ check(svg.includes('id="flag-icons-'+code+'"'),"Batch20 source identity "+path);
+ const v=svg.match(/viewBox="\s*([-\d.]+)\s+([-\d.]+)\s+([\d.]+)\s+([\d.]+)\s*"/);
+ check(v&&Math.abs(Number(v[3])/Number(v[4])-ratio)<0.00001,"Batch20 geometry "+path);
+}
+check((read("currency-only/reports/edition-1/batch19.html").match(/<article class="card">/g)||[]).length===10,"Batch19 report cards");
+check(read("currency-only/reports/edition-1/batch19.html").includes('href="../../../currency-only/batch20.html"'),"Batch19 next button");
+check(read("currency-only/reports/edition-1/batch19.html").includes("132/189")&&read("currency-only/reports/edition-1/batch19.html").includes("139/189"),"Batch19 score");
+
 const runner="currency-only/tools/render-report.mjs";
 // ES-module syntax is verified by `node --check currency-only/tools/render-report.mjs` in CI.
 const dir=mkdtempSync(join(tmpdir(),"currency-only-format-"));

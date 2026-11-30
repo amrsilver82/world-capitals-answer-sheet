@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "engine": "currency_only_v1",
+  "edition": 1,
+  "round_id": "world_flags_to_currencies_only_edition_1",
+  "title": "World Flags → Currencies Only — Edition 1",
+  "preview_only": false,
+  "scoring_enabled": true,
+  "stage": "initial",
+  "batch": 20,
+  "total_batches": 20,
+  "total_countries": 195,
+  "question_count": 5,
+  "start_question": 191,
+  "end_question": 195,
+  "questions": [
+    {
+      "n": 191,
+      "asset": "./flags/canonical/727243300cad.svg"
+    },
+    {
+      "n": 192,
+      "asset": "./flags/canonical/8499213a70b3.svg"
+    },
+    {
+      "n": 193,
+      "asset": "./flags/canonical/407ace8a6d9d.svg"
+    },
+    {
+      "n": 194,
+      "asset": "./flags/canonical/a34d2de2ca05.svg"
+    },
+    {
+      "n": 195,
+      "asset": "./flags/canonical/fd45b3a861bc.svg"
+    }
+  ]
+}
