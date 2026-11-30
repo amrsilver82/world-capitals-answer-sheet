@@ -1,0 +1,60 @@
+{
+  "status": "browser_test_passed",
+  "source_commit": "3d0379020f0b5bd3da38e09312d261d5717beae2",
+  "images": 8,
+  "browser_tests": 6,
+  "all_images_loaded": true,
+  "game_assets_unchanged": true,
+  "files": [
+    {
+      "path": "flag-review/2026-11-30/review-png/all-four-flags.png",
+      "sha": "76d63f43e2180cd7ad0025a3b11c136eecc29ebd",
+      "size": 159410
+    },
+    {
+      "path": "flag-review/2026-11-30/review-png/browser-full-page.png",
+      "sha": "1128d5a3a05f3adaf0d7f86ebbcab0a7d521cf06",
+      "size": 568722
+    },
+    {
+      "path": "flag-review/2026-11-30/review-png/bs-candidate.png",
+      "sha": "7996c74b43e85481c72532fd0eba93a707066d18",
+      "size": 7672
+    },
+    {
+      "path": "flag-review/2026-11-30/review-png/bs-old.png",
+      "sha": "91e2f6b645c4663022684940919e3485cda78412",
+      "size": 12601
+    },
+    {
+      "path": "flag-review/2026-11-30/review-png/kp-candidate.png",
+      "sha": "83bbfbf0a02367088845424eb54c93fe046818d2",
+      "size": 11331
+    },
+    {
+      "path": "flag-review/2026-11-30/review-png/kp-old.png",
+      "sha": "48d442c61e9678f7e6059b995251a582659148ba",
+      "size": 13184
+    },
+    {
+      "path": "flag-review/2026-11-30/review-png/kr-candidate.png",
+      "sha": "87a251f6d8c0ff269f98428c2a8cafa8f909acaf",
+      "size": 23058
+    },
+    {
+      "path": "flag-review/2026-11-30/review-png/kr-old.png",
+      "sha": "671b667eafca3c3435a41961f2d1f722a9d716f7",
+      "size": 25998
+    },
+    {
+      "path": "flag-review/2026-11-30/review-png/om-candidate.png",
+      "sha": "fda9d646694202188104f5aef2d0e3adf08c8af7",
+      "size": 21233
+    },
+    {
+      "path": "flag-review/2026-11-30/review-png/om-old.png",
+      "sha": "fc7649f171b5585fb39c2b9ddf375a5616ddd107",
+      "size": 16459
+    }
+  ]
+}
