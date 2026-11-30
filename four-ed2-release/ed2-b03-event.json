@@ -1,0 +1,323 @@
+{
+  "engine": "four_v2",
+  "edition": 2,
+  "batch": 3,
+  "status": "complete",
+  "committed_questions": 30,
+  "records": [
+    {
+      "q": 21,
+      "asset": "flags/canonical/e11b225a2713.svg",
+      "country": "Cameroon",
+      "correct_capital": "Yaoundé",
+      "correct_languages": "French; English",
+      "correct_currency": {
+        "name": "Central African CFA Franc",
+        "iso": "XAF"
+      },
+      "your": {
+        "country": "cameroon",
+        "capital": "yaounde",
+        "language": "French",
+        "currency": "Franc"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "independent",
+      "note": ""
+    },
+    {
+      "q": 22,
+      "asset": "flags/canonical/0846724d179a.svg",
+      "country": "Benin",
+      "correct_capital": "Porto-Novo",
+      "correct_languages": "French",
+      "correct_currency": {
+        "name": "West African CFA Franc",
+        "iso": "XOF"
+      },
+      "your": {
+        "country": "benin",
+        "capital": "porto novo",
+        "language": "French",
+        "currency": "Franc"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "independent",
+      "note": ""
+    },
+    {
+      "q": 23,
+      "asset": "flags/canonical/345a2acbca3b.svg",
+      "country": "Gambia",
+      "correct_capital": "Banjul",
+      "correct_languages": "English",
+      "correct_currency": {
+        "name": "Gambian Dalasi",
+        "iso": "GMD"
+      },
+      "your": {
+        "country": "gambia",
+        "capital": "banjul",
+        "language": "English",
+        "currency": "Don't know — give up (0 points)"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "wrong",
+      "note": "Currency attempts Franc → Pound → Shilling → Dollar; requested clue (six letters, starts D, ends I); gave up. Wrong, zero points."
+    },
+    {
+      "q": 24,
+      "asset": "flags/canonical/80060ca58bb7.svg",
+      "country": "Brunei",
+      "correct_capital": "Bandar Seri Begawan",
+      "correct_languages": "Malay",
+      "correct_currency": {
+        "name": "Brunei Dollar",
+        "iso": "BND"
+      },
+      "your": {
+        "country": "brunei",
+        "capital": "bandar seri bagwan",
+        "language": "malay",
+        "currency": "Dollar"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "independent",
+      "note": "Capital phonetic variant accepted. Currency Rupee → Pound → Dollar; independent retry."
+    },
+    {
+      "q": 25,
+      "asset": "flags/canonical/668eaa13f61f.svg",
+      "country": "Tanzania",
+      "correct_capital": "Dodoma",
+      "correct_languages": "Swahili; English",
+      "correct_currency": {
+        "name": "Tanzanian Shilling",
+        "iso": "TZS"
+      },
+      "your": {
+        "country": "tanzania",
+        "capital": "dodoma",
+        "language": "English",
+        "currency": "Shilling"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "independent",
+      "note": ""
+    },
+    {
+      "q": 26,
+      "asset": "flags/canonical/c9b23b4988b3.svg",
+      "country": "Canada",
+      "correct_capital": "Ottawa",
+      "correct_languages": "English; French",
+      "correct_currency": {
+        "name": "Canadian Dollar",
+        "iso": "CAD"
+      },
+      "your": {
+        "country": "canada",
+        "capital": "ottawa",
+        "language": "English",
+        "currency": "Dollar"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "independent",
+      "note": ""
+    },
+    {
+      "q": 27,
+      "asset": "flags/canonical/ff394c411211.svg",
+      "country": "Nauru",
+      "correct_capital": "No official capital; Yaren (de facto seat)",
+      "correct_languages": "Nauruan; English",
+      "correct_currency": {
+        "name": "Australian Dollar",
+        "iso": "AUD"
+      },
+      "your": {
+        "country": "nauru",
+        "capital": "no capital",
+        "language": "English",
+        "currency": "Dollar"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "independent",
+      "note": "No capital accepted: Nauru has no official capital; Yaren is de facto seat."
+    },
+    {
+      "q": 28,
+      "asset": "flags/canonical/3fa44bd09d3a.svg",
+      "country": "Guyana",
+      "correct_capital": "Georgetown",
+      "correct_languages": "English",
+      "correct_currency": {
+        "name": "Guyanaese Dollar",
+        "iso": "GYD"
+      },
+      "your": {
+        "country": "guyana",
+        "capital": "georetown",
+        "language": "English",
+        "currency": "Dollar"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "independent",
+      "note": "Recognizable capital spelling accepted."
+    },
+    {
+      "q": 29,
+      "asset": "flags/canonical/a7d52f2cb41c.svg",
+      "country": "Cambodia",
+      "correct_capital": "Phnom Penh",
+      "correct_languages": "Khmer",
+      "correct_currency": {
+        "name": "Cambodian Riel",
+        "iso": "KHR"
+      },
+      "your": {
+        "country": "cambodia",
+        "capital": "bnom bnah",
+        "language": "khmer",
+        "currency": "Don't know — give up (0 points)"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "wrong",
+      "note": "Capital phonetic variant accepted. Currency Riyal / Rial → Pound → Dollar; requested clue (four letters, starts R, similar but distinct from original); ranc; gave up. Wrong, zero points."
+    },
+    {
+      "q": 30,
+      "asset": "flags/canonical/953646f933ed.svg",
+      "country": "Bangladesh",
+      "correct_capital": "Dhaka",
+      "correct_languages": "Bengali",
+      "correct_currency": {
+        "name": "Bangladeshi Taka",
+        "iso": "BDT"
+      },
+      "your": {
+        "country": "bangladish",
+        "capital": "dhaka",
+        "language": "bangali",
+        "currency": "Don't know — give up (0 points)"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "wrong",
+      "note": "Recognizable country spelling accepted. Language Hindi → Tamil → Bengali (bangali) independent retry. Currency Rupee → Riyal / Rial → Dollar → Pound → Shilling → gave up, no clue. Wrong, zero points."
+    }
+  ],
+  "batch_score": {
+    "flag": {
+      "denominator": 10,
+      "pure": 10,
+      "pure_plus_assisted": 10,
+      "independent": 10,
+      "assisted": 0,
+      "wrong": 0,
+      "cancelled": 0
+    },
+    "capital": {
+      "denominator": 10,
+      "pure": 10,
+      "pure_plus_assisted": 10,
+      "independent": 10,
+      "assisted": 0,
+      "wrong": 0,
+      "cancelled": 0
+    },
+    "language": {
+      "denominator": 10,
+      "pure": 10,
+      "pure_plus_assisted": 10,
+      "independent": 10,
+      "assisted": 0,
+      "wrong": 0,
+      "cancelled": 0
+    },
+    "currency": {
+      "denominator": 10,
+      "pure": 7,
+      "pure_plus_assisted": 7,
+      "independent": 7,
+      "assisted": 0,
+      "wrong": 3,
+      "cancelled": 0
+    },
+    "combined": {
+      "denominator": 40,
+      "pure": 37,
+      "pure_plus_assisted": 37,
+      "independent": 37,
+      "assisted": 0,
+      "wrong": 3,
+      "cancelled": 0
+    }
+  },
+  "cumulative": {
+    "flag": {
+      "denominator": 30,
+      "pure": 30,
+      "pure_plus_assisted": 30,
+      "independent": 30,
+      "assisted": 0,
+      "wrong": 0,
+      "cancelled": 0
+    },
+    "capital": {
+      "denominator": 30,
+      "pure": 30,
+      "pure_plus_assisted": 30,
+      "independent": 30,
+      "assisted": 0,
+      "wrong": 0,
+      "cancelled": 0
+    },
+    "language": {
+      "denominator": 30,
+      "pure": 30,
+      "pure_plus_assisted": 30,
+      "independent": 30,
+      "assisted": 0,
+      "wrong": 0,
+      "cancelled": 0
+    },
+    "currency": {
+      "denominator": 30,
+      "pure": 27,
+      "pure_plus_assisted": 27,
+      "independent": 27,
+      "assisted": 0,
+      "wrong": 3,
+      "cancelled": 0
+    },
+    "combined": {
+      "denominator": 120,
+      "pure": 117,
+      "pure_plus_assisted": 117,
+      "independent": 117,
+      "assisted": 0,
+      "wrong": 3,
+      "cancelled": 0
+    }
+  }
+}
