@@ -69,7 +69,9 @@
       ],
       "provenance": "Visual candidate inspected; third-party reconstruction, not directly downloaded government SVG. Exact bytes still need to be archived and checked; approval here is for the depicted candidate, not permission to substitute a different SVG.",
       "recommendation": "Prefer the revised proportions, subject to final exact-asset verification.",
-      "eligible": false
+      "eligible": false,
+      "review_only_candidate_file": "flag-review/2026-11-30/review-only-assets/kp-candidate.svg",
+      "candidate_sha256": "0d8021dcac4c1977c37a64f6614081a782879489e0f85f47b37051bcecb8677e"
     },
     {
       "code": "OM",
@@ -96,7 +98,9 @@
       ],
       "provenance": "Visual candidate inspected; third-party SVG sourced to the decree. Geometry verified against gazette, colours not officially certified. Exact bytes still need to be archived and checked; no automatic use.",
       "recommendation": "Prefer decree-compliant geometry, subject to final exact-asset verification.",
-      "eligible": false
+      "eligible": false,
+      "review_only_candidate_file": "flag-review/2026-11-30/review-only-assets/om-candidate.svg",
+      "candidate_sha256": "ca68793d367db97c586ef2aebe05cba35a4f2f0668cb43357bc7c9986562e45e"
     }
   ],
   "authorization": "No changes authorized; KP and OM visual candidates require exact byte verification and final approval before application."
