@@ -1,0 +1,60 @@
+{
+  "status": "approved_exact_four",
+  "decisions": [
+    {
+      "country": "Bahamas",
+      "code": "bs",
+      "baseline_path": "flags/canonical/5cc918e5ad40.svg",
+      "baseline_sha": "5cc918e5ad40ee0af8f8d819ca3666f0e7026530",
+      "approved_path": "flags/canonical/4802f5fa5ca8.svg",
+      "approved_sha": "4802f5fa5ca851ddd05ff01cbedc43e7c16967df",
+      "decision": "owner_approved_exact_reviewed_candidate",
+      "approved_sha256": "755d848c748929314a2135727dd82a4b97910ccdd60ec739bd46a2f77efb1396",
+      "review_png": "review-png/bs-candidate.png",
+      "png_sha256": "183d2b2e6fa275875472ae81cdb7d62a6732eb8317f0e178cc2f8d5c9a72f980",
+      "source": "flags/canonical/4802f5fa5ca8.svg"
+    },
+    {
+      "country": "North Korea",
+      "code": "kp",
+      "baseline_path": "flags/canonical/ad1b713f16ec.svg",
+      "baseline_sha": "ad1b713f16ecc8b1bc06a391568ded01f627d73d",
+      "approved_path": "flags/canonical/74058db1019b.svg",
+      "approved_sha": "74058db1019b8d3cce3b7e32d3c2c7eca5b0d70c",
+      "decision": "owner_approved_exact_reviewed_candidate",
+      "approved_sha256": "0d8021dcac4c1977c37a64f6614081a782879489e0f85f47b37051bcecb8677e",
+      "review_png": "review-png/kp-candidate.png",
+      "png_sha256": "f04a1e923ef96776e6fe14b1dcc78b1483aae6877acefa0a75d34eed7453b045",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_North_Korea_%28Naenara_Oct_2026%29.svg"
+    },
+    {
+      "country": "Oman",
+      "code": "om",
+      "baseline_path": "flags/canonical/8499213a70b3.svg",
+      "baseline_sha": "8499213a70b3d1bdb79d0abee0587b32aa9f3bec",
+      "approved_path": "flags/canonical/ecd5688c31bd.svg",
+      "approved_sha": "ecd5688c31bd44f497110f9d486e450ec7b405cc",
+      "decision": "owner_approved_exact_reviewed_candidate",
+      "approved_sha256": "ca68793d367db97c586ef2aebe05cba35a4f2f0668cb43357bc7c9986562e45e",
+      "review_png": "review-png/om-candidate.png",
+      "png_sha256": "074108ef2ea263aa503a8b7d957158aec9efbfe3ed016d6c9019bd30d859e37f",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/Flag_of_Oman_2026.svg"
+    },
+    {
+      "country": "South Korea",
+      "code": "kr",
+      "baseline_path": "flags/canonical/6947eab2b390.svg",
+      "baseline_sha": "6947eab2b3902872175f81d84f6966e170083c0d",
+      "approved_path": "flags/canonical/887b061d931f.svg",
+      "approved_sha": "887b061d931ff293faa303ef475d4362339d7003",
+      "decision": "owner_approved_exact_reviewed_candidate",
+      "approved_sha256": "ae331ce967ae5717dd34ba72c22f25e52069e65534e1c05192eb8fd19c336859",
+      "review_png": "review-png/kr-candidate.png",
+      "png_sha256": "e180a4b16517077b553fa29f4588c1effa99c8f248b5e370cae7be6a1314bc4f",
+      "source": "flags/canonical/887b061d931f.svg"
+    }
+  ],
+  "verification": "SHA256 recomputed directly from every candidate and matched PNG verification; candidate SVG bytes copied by existing Git blob reference; no historical flag overwritten",
+  "remaining_191": "unchanged",
+  "relaunch_authorized": false
+}

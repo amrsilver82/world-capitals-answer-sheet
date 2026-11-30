@@ -1,0 +1,1787 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "status": "four_approved_changes_championship_halted",
+  "baseline": "last completed Currency Only Edition 1 illustrated-report artwork, with historical approved overrides",
+  "total": 195,
+  "approved_changes": 4,
+  "unchanged": 191,
+  "owner_instruction": "Approve Bahamas and South Korea exact displayed SVG; North Korea and Oman conditional on exact reviewed SVG bytes being verified; commit all changes; no other flags changed; keep championship halted. Subsequent clarification confirms no redundant approval for exact identical bytes.",
+  "review_commit": "19c3a2e3166c212c926c39c948917d3095e23f3e",
+  "review_url": "https://amrsilver82.github.io/world-capitals-answer-sheet/flag-review/2026-11-30/owner-approval-png.html",
+  "comparison_image_url": "https://amrsilver82.github.io/world-capitals-answer-sheet/flag-review/2026-11-30/review-png/all-four-flags.png",
+  "relaunch_authorized": false,
+  "rows": [
+    {
+      "country": "Afghanistan",
+      "code": "af",
+      "baseline_path": "flags/canonical/4dbe4556e12f.svg",
+      "baseline_sha": "4dbe4556e12f2040f27e35f423e35a8106b21af9",
+      "approved_path": "flags/canonical/4dbe4556e12f.svg",
+      "approved_sha": "4dbe4556e12f2040f27e35f423e35a8106b21af9",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Albania",
+      "code": "al",
+      "baseline_path": "flags/canonical/e85d95f0f0a6.svg",
+      "baseline_sha": "e85d95f0f0a67d3d2fdd828c289a1c80210e7022",
+      "approved_path": "flags/canonical/e85d95f0f0a6.svg",
+      "approved_sha": "e85d95f0f0a67d3d2fdd828c289a1c80210e7022",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Algeria",
+      "code": "dz",
+      "baseline_path": "flags/canonical/5059089b7bd5.svg",
+      "baseline_sha": "5059089b7bd5ecda28b24537661c2b72f138fa4b",
+      "approved_path": "flags/canonical/5059089b7bd5.svg",
+      "approved_sha": "5059089b7bd5ecda28b24537661c2b72f138fa4b",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Andorra",
+      "code": "ad",
+      "baseline_path": "flags/canonical/199ff198e7e4.svg",
+      "baseline_sha": "199ff198e7e4a1f542de9606e0832998cbc82f7e",
+      "approved_path": "flags/canonical/199ff198e7e4.svg",
+      "approved_sha": "199ff198e7e4a1f542de9606e0832998cbc82f7e",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Angola",
+      "code": "ao",
+      "baseline_path": "flags/canonical/4cfa0ccae0cc.svg",
+      "baseline_sha": "4cfa0ccae0ccc0ec3c42f1d6e6cf1aa790c49667",
+      "approved_path": "flags/canonical/4cfa0ccae0cc.svg",
+      "approved_sha": "4cfa0ccae0ccc0ec3c42f1d6e6cf1aa790c49667",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Antigua and Barbuda",
+      "code": "ag",
+      "baseline_path": "flags/canonical/7b9b8a107a7d.svg",
+      "baseline_sha": "7b9b8a107a7d8f42f866cf6c57d31bf29cc3143c",
+      "approved_path": "flags/canonical/7b9b8a107a7d.svg",
+      "approved_sha": "7b9b8a107a7d8f42f866cf6c57d31bf29cc3143c",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Argentina",
+      "code": "ar",
+      "baseline_path": "flags/canonical/c753da103f3c.svg",
+      "baseline_sha": "c753da103f3ceae0a975b6eda70c2776f7467c5f",
+      "approved_path": "flags/canonical/c753da103f3c.svg",
+      "approved_sha": "c753da103f3ceae0a975b6eda70c2776f7467c5f",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Armenia",
+      "code": "am",
+      "baseline_path": "flags/canonical/99fa4dc5979a.svg",
+      "baseline_sha": "99fa4dc5979a45b249ca805c2a43d3a8c74841d2",
+      "approved_path": "flags/canonical/99fa4dc5979a.svg",
+      "approved_sha": "99fa4dc5979a45b249ca805c2a43d3a8c74841d2",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Australia",
+      "code": "au",
+      "baseline_path": "flags/canonical/96e80768bb70.svg",
+      "baseline_sha": "96e80768bb7084e490fd34ad626f40d5cea1ac7b",
+      "approved_path": "flags/canonical/96e80768bb70.svg",
+      "approved_sha": "96e80768bb7084e490fd34ad626f40d5cea1ac7b",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Austria",
+      "code": "at",
+      "baseline_path": "flags/canonical/dd52af16a46f.svg",
+      "baseline_sha": "dd52af16a46f0404aefc346e52a56a233a06e066",
+      "approved_path": "flags/canonical/dd52af16a46f.svg",
+      "approved_sha": "dd52af16a46f0404aefc346e52a56a233a06e066",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Azerbaijan",
+      "code": "az",
+      "baseline_path": "flags/canonical/9513db2bdb77.svg",
+      "baseline_sha": "9513db2bdb776e18f473fe69c3566ccce88ef827",
+      "approved_path": "flags/canonical/9513db2bdb77.svg",
+      "approved_sha": "9513db2bdb776e18f473fe69c3566ccce88ef827",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Bahamas",
+      "code": "bs",
+      "baseline_path": "flags/canonical/5cc918e5ad40.svg",
+      "baseline_sha": "5cc918e5ad40ee0af8f8d819ca3666f0e7026530",
+      "approved_path": "flags/canonical/4802f5fa5ca8.svg",
+      "approved_sha": "4802f5fa5ca851ddd05ff01cbedc43e7c16967df",
+      "decision": "owner_approved_exact_reviewed_candidate",
+      "approved_sha256": "755d848c748929314a2135727dd82a4b97910ccdd60ec739bd46a2f77efb1396",
+      "review_png": "review-png/bs-candidate.png",
+      "png_sha256": "183d2b2e6fa275875472ae81cdb7d62a6732eb8317f0e178cc2f8d5c9a72f980",
+      "source": "flags/canonical/4802f5fa5ca8.svg"
+    },
+    {
+      "country": "Bahrain",
+      "code": "bh",
+      "baseline_path": "flags/canonical/65c4880886e0.svg",
+      "baseline_sha": "65c4880886e04db6a5506deb92c0e18ca43da148",
+      "approved_path": "flags/canonical/65c4880886e0.svg",
+      "approved_sha": "65c4880886e04db6a5506deb92c0e18ca43da148",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Bangladesh",
+      "code": "bd",
+      "baseline_path": "flags/canonical/953646f933ed.svg",
+      "baseline_sha": "953646f933edb473e2e65d352fd237b242c87d13",
+      "approved_path": "flags/canonical/953646f933ed.svg",
+      "approved_sha": "953646f933edb473e2e65d352fd237b242c87d13",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Barbados",
+      "code": "bb",
+      "baseline_path": "flags/canonical/db89a3505bc1.svg",
+      "baseline_sha": "db89a3505bc1faf0a7a9aa270531c83279d88dca",
+      "approved_path": "flags/canonical/db89a3505bc1.svg",
+      "approved_sha": "db89a3505bc1faf0a7a9aa270531c83279d88dca",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Belarus",
+      "code": "by",
+      "baseline_path": "flags/canonical/1b664b572ee5.svg",
+      "baseline_sha": "1b664b572ee53919506856ec89fb8d5c099a0196",
+      "approved_path": "flags/canonical/1b664b572ee5.svg",
+      "approved_sha": "1b664b572ee53919506856ec89fb8d5c099a0196",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Belgium",
+      "code": "be",
+      "baseline_path": "flags/canonical/5f6aae5677c1.svg",
+      "baseline_sha": "5f6aae5677c1f5bd1d8aa3221e5b99d266dee899",
+      "approved_path": "flags/canonical/5f6aae5677c1.svg",
+      "approved_sha": "5f6aae5677c1f5bd1d8aa3221e5b99d266dee899",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Belize",
+      "code": "bz",
+      "baseline_path": "flags/canonical/d81b16c23d44.svg",
+      "baseline_sha": "d81b16c23d446934aa0876086d8b1abeea833f9c",
+      "approved_path": "flags/canonical/d81b16c23d44.svg",
+      "approved_sha": "d81b16c23d446934aa0876086d8b1abeea833f9c",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Benin",
+      "code": "bj",
+      "baseline_path": "flags/canonical/0846724d179a.svg",
+      "baseline_sha": "0846724d179abc3f815246236d220f6f43b9bd1a",
+      "approved_path": "flags/canonical/0846724d179a.svg",
+      "approved_sha": "0846724d179abc3f815246236d220f6f43b9bd1a",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Bhutan",
+      "code": "bt",
+      "baseline_path": "flags/canonical/1ac7f0c41bae.svg",
+      "baseline_sha": "1ac7f0c41bae27de3a4e1556e1b466d667ee3dca",
+      "approved_path": "flags/canonical/1ac7f0c41bae.svg",
+      "approved_sha": "1ac7f0c41bae27de3a4e1556e1b466d667ee3dca",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Bolivia",
+      "code": "bo",
+      "baseline_path": "flags/canonical/13cdfff1a7a0.svg",
+      "baseline_sha": "13cdfff1a7a051d73ed10d07e18e0b0373cd55ad",
+      "approved_path": "flags/canonical/13cdfff1a7a0.svg",
+      "approved_sha": "13cdfff1a7a051d73ed10d07e18e0b0373cd55ad",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "code": "ba",
+      "baseline_path": "flags/canonical/c46d2027719a.svg",
+      "baseline_sha": "c46d2027719af3fe21fd3a21a72d51d92dd5eae9",
+      "approved_path": "flags/canonical/c46d2027719a.svg",
+      "approved_sha": "c46d2027719af3fe21fd3a21a72d51d92dd5eae9",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Botswana",
+      "code": "bw",
+      "baseline_path": "flags/canonical/3435608d6c0d.svg",
+      "baseline_sha": "3435608d6c0daa48ae4a042eee336f58b9886bb9",
+      "approved_path": "flags/canonical/3435608d6c0d.svg",
+      "approved_sha": "3435608d6c0daa48ae4a042eee336f58b9886bb9",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Brazil",
+      "code": "br",
+      "baseline_path": "flags/canonical/95fb4b040fa4.svg",
+      "baseline_sha": "95fb4b040fa4c8b6a7d73498f9a54a284ebf7da8",
+      "approved_path": "flags/canonical/95fb4b040fa4.svg",
+      "approved_sha": "95fb4b040fa4c8b6a7d73498f9a54a284ebf7da8",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Brunei",
+      "code": "bn",
+      "baseline_path": "flags/canonical/80060ca58bb7.svg",
+      "baseline_sha": "80060ca58bb70ddcf72285894122948d0f93bd81",
+      "approved_path": "flags/canonical/80060ca58bb7.svg",
+      "approved_sha": "80060ca58bb70ddcf72285894122948d0f93bd81",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Bulgaria",
+      "code": "bg",
+      "baseline_path": "flags/canonical/d2f3a6f0cfc2.svg",
+      "baseline_sha": "d2f3a6f0cfc2b12076ee5bd0116aa17f9b0bf769",
+      "approved_path": "flags/canonical/d2f3a6f0cfc2.svg",
+      "approved_sha": "d2f3a6f0cfc2b12076ee5bd0116aa17f9b0bf769",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Burkina Faso",
+      "code": "bf",
+      "baseline_path": "flags/canonical/471382258410.svg",
+      "baseline_sha": "471382258410ebcce7b5de4243c6fcc3dfe783b9",
+      "approved_path": "flags/canonical/471382258410.svg",
+      "approved_sha": "471382258410ebcce7b5de4243c6fcc3dfe783b9",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Burundi",
+      "code": "bi",
+      "baseline_path": "flags/canonical/6b2c6cc3a467.svg",
+      "baseline_sha": "6b2c6cc3a4675a8f408a1e0a86beab0ccaac448d",
+      "approved_path": "flags/canonical/6b2c6cc3a467.svg",
+      "approved_sha": "6b2c6cc3a4675a8f408a1e0a86beab0ccaac448d",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Cabo Verde",
+      "code": "cv",
+      "baseline_path": "flags/canonical/aec8994902cc.svg",
+      "baseline_sha": "aec8994902cc9f6db819856d61d54d2ff4c9cc93",
+      "approved_path": "flags/canonical/aec8994902cc.svg",
+      "approved_sha": "aec8994902cc9f6db819856d61d54d2ff4c9cc93",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Cambodia",
+      "code": "kh",
+      "baseline_path": "flags/canonical/a7d52f2cb41c.svg",
+      "baseline_sha": "a7d52f2cb41c6b5c83316cdb0c672adf01c44d10",
+      "approved_path": "flags/canonical/a7d52f2cb41c.svg",
+      "approved_sha": "a7d52f2cb41c6b5c83316cdb0c672adf01c44d10",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Cameroon",
+      "code": "cm",
+      "baseline_path": "flags/canonical/e11b225a2713.svg",
+      "baseline_sha": "e11b225a27139193671345f1537a2e841d4d854a",
+      "approved_path": "flags/canonical/e11b225a2713.svg",
+      "approved_sha": "e11b225a27139193671345f1537a2e841d4d854a",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Canada",
+      "code": "ca",
+      "baseline_path": "flags/canonical/c9b23b4988b3.svg",
+      "baseline_sha": "c9b23b4988b326e10be7508e91919fd1d29ec852",
+      "approved_path": "flags/canonical/c9b23b4988b3.svg",
+      "approved_sha": "c9b23b4988b326e10be7508e91919fd1d29ec852",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Central African Republic",
+      "code": "cf",
+      "baseline_path": "flags/canonical/a6cd3670f272.svg",
+      "baseline_sha": "a6cd3670f27279db2138f14ab185f1ac44ed3c64",
+      "approved_path": "flags/canonical/a6cd3670f272.svg",
+      "approved_sha": "a6cd3670f27279db2138f14ab185f1ac44ed3c64",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Chad",
+      "code": "td",
+      "baseline_path": "flags/canonical/f7899ce1231f.svg",
+      "baseline_sha": "f7899ce1231fd38ca3c447c12e8a7aacdb5eac7e",
+      "approved_path": "flags/canonical/f7899ce1231f.svg",
+      "approved_sha": "f7899ce1231fd38ca3c447c12e8a7aacdb5eac7e",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Chile",
+      "code": "cl",
+      "baseline_path": "flags/canonical/f8463fe03de3.svg",
+      "baseline_sha": "f8463fe03de33bd422b0b70d2befbc49d2b896d8",
+      "approved_path": "flags/canonical/f8463fe03de3.svg",
+      "approved_sha": "f8463fe03de33bd422b0b70d2befbc49d2b896d8",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "China",
+      "code": "cn",
+      "baseline_path": "flags/canonical/a61df2468442.svg",
+      "baseline_sha": "a61df24684424f9b4a433f8e7b1463b41054f430",
+      "approved_path": "flags/canonical/a61df2468442.svg",
+      "approved_sha": "a61df24684424f9b4a433f8e7b1463b41054f430",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Colombia",
+      "code": "co",
+      "baseline_path": "flags/canonical/ebd0a0fb2d4b.svg",
+      "baseline_sha": "ebd0a0fb2d4b374a6e3f6722436bd54ea89e0520",
+      "approved_path": "flags/canonical/ebd0a0fb2d4b.svg",
+      "approved_sha": "ebd0a0fb2d4b374a6e3f6722436bd54ea89e0520",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Comoros",
+      "code": "km",
+      "baseline_path": "flags/canonical/712960f498fa.svg",
+      "baseline_sha": "712960f498fae8fe79516e57004a847e0190d4bb",
+      "approved_path": "flags/canonical/712960f498fa.svg",
+      "approved_sha": "712960f498fae8fe79516e57004a847e0190d4bb",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Costa Rica",
+      "code": "cr",
+      "baseline_path": "flags/canonical/6403dcfb034c.svg",
+      "baseline_sha": "6403dcfb034ce8417a44f3a0859665f32577ed67",
+      "approved_path": "flags/canonical/6403dcfb034c.svg",
+      "approved_sha": "6403dcfb034ce8417a44f3a0859665f32577ed67",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Côte d'Ivoire",
+      "code": "ci",
+      "baseline_path": "flags/canonical/e400f0c1cd40.svg",
+      "baseline_sha": "e400f0c1cd408e21b0f09efd8bcb98b5e0866536",
+      "approved_path": "flags/canonical/e400f0c1cd40.svg",
+      "approved_sha": "e400f0c1cd408e21b0f09efd8bcb98b5e0866536",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Croatia",
+      "code": "hr",
+      "baseline_path": "flags/canonical/dde825c30a92.svg",
+      "baseline_sha": "dde825c30a9231c3f31fe9e70ed0e8971a2abd2a",
+      "approved_path": "flags/canonical/dde825c30a92.svg",
+      "approved_sha": "dde825c30a9231c3f31fe9e70ed0e8971a2abd2a",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Cuba",
+      "code": "cu",
+      "baseline_path": "flags/canonical/d88e6b10e376.svg",
+      "baseline_sha": "d88e6b10e376b91f23b7a6052f031e921294f4de",
+      "approved_path": "flags/canonical/d88e6b10e376.svg",
+      "approved_sha": "d88e6b10e376b91f23b7a6052f031e921294f4de",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Cyprus",
+      "code": "cy",
+      "baseline_path": "flags/canonical/918228add1ef.svg",
+      "baseline_sha": "918228add1ef8fc56d7a21ca5ce16f34fa73bbb1",
+      "approved_path": "flags/canonical/918228add1ef.svg",
+      "approved_sha": "918228add1ef8fc56d7a21ca5ce16f34fa73bbb1",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Czech Republic",
+      "code": "cz",
+      "baseline_path": "flags/canonical/d437e93137a9.svg",
+      "baseline_sha": "d437e93137a9ef4989aae3eb058eea7bba708edf",
+      "approved_path": "flags/canonical/d437e93137a9.svg",
+      "approved_sha": "d437e93137a9ef4989aae3eb058eea7bba708edf",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Democratic Republic of the Congo",
+      "code": "cd",
+      "baseline_path": "flags/canonical/54fe356449b8.svg",
+      "baseline_sha": "54fe356449b8d83278540a03b22f80ab2cb4a89b",
+      "approved_path": "flags/canonical/54fe356449b8.svg",
+      "approved_sha": "54fe356449b8d83278540a03b22f80ab2cb4a89b",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Denmark",
+      "code": "dk",
+      "baseline_path": "flags/canonical/0fdb98b44005.svg",
+      "baseline_sha": "0fdb98b44005a0ea121d7a00a831299d0033aad3",
+      "approved_path": "flags/canonical/0fdb98b44005.svg",
+      "approved_sha": "0fdb98b44005a0ea121d7a00a831299d0033aad3",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Djibouti",
+      "code": "dj",
+      "baseline_path": "flags/canonical/9b00a8205662.svg",
+      "baseline_sha": "9b00a82056625e86235dc988080d3c142f9dbcca",
+      "approved_path": "flags/canonical/9b00a8205662.svg",
+      "approved_sha": "9b00a82056625e86235dc988080d3c142f9dbcca",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Dominica",
+      "code": "dm",
+      "baseline_path": "flags/canonical/5ed4f898912f.svg",
+      "baseline_sha": "5ed4f898912f4a2078e80372f611c327635627ff",
+      "approved_path": "flags/canonical/5ed4f898912f.svg",
+      "approved_sha": "5ed4f898912f4a2078e80372f611c327635627ff",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Dominican Republic",
+      "code": "do",
+      "baseline_path": "flags/canonical/2f4c37cfbeb1.svg",
+      "baseline_sha": "2f4c37cfbeb16a84dbcd78141658997a01346afd",
+      "approved_path": "flags/canonical/2f4c37cfbeb1.svg",
+      "approved_sha": "2f4c37cfbeb16a84dbcd78141658997a01346afd",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Ecuador",
+      "code": "ec",
+      "baseline_path": "flags/canonical/88c50bf61656.svg",
+      "baseline_sha": "88c50bf616564c5ed2d5d895572d4f54fcc9b29b",
+      "approved_path": "flags/canonical/88c50bf61656.svg",
+      "approved_sha": "88c50bf616564c5ed2d5d895572d4f54fcc9b29b",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Egypt",
+      "code": "eg",
+      "baseline_path": "flags/canonical/88e32b3ae666.svg",
+      "baseline_sha": "88e32b3ae6666464a0a5b4e3303430af481afcf5",
+      "approved_path": "flags/canonical/88e32b3ae666.svg",
+      "approved_sha": "88e32b3ae6666464a0a5b4e3303430af481afcf5",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "El Salvador",
+      "code": "sv",
+      "baseline_path": "flags/canonical/c6b14564860b.svg",
+      "baseline_sha": "c6b14564860b646337b4bd641c25bf74c28f0733",
+      "approved_path": "flags/canonical/c6b14564860b.svg",
+      "approved_sha": "c6b14564860b646337b4bd641c25bf74c28f0733",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Equatorial Guinea",
+      "code": "gq",
+      "baseline_path": "flags/canonical/6a288339017b.svg",
+      "baseline_sha": "6a288339017b772705a90ccd5d0b76ce89fa3604",
+      "approved_path": "flags/canonical/6a288339017b.svg",
+      "approved_sha": "6a288339017b772705a90ccd5d0b76ce89fa3604",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Eritrea",
+      "code": "er",
+      "baseline_path": "flags/canonical/be54ef21dcf8.svg",
+      "baseline_sha": "be54ef21dcf8feabeb6b65cc7f3225f495967512",
+      "approved_path": "flags/canonical/be54ef21dcf8.svg",
+      "approved_sha": "be54ef21dcf8feabeb6b65cc7f3225f495967512",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Estonia",
+      "code": "ee",
+      "baseline_path": "flags/canonical/85ad0a1e853e.svg",
+      "baseline_sha": "85ad0a1e853eb6da7e5edab1f29219be4d987fec",
+      "approved_path": "flags/canonical/85ad0a1e853e.svg",
+      "approved_sha": "85ad0a1e853eb6da7e5edab1f29219be4d987fec",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Eswatini",
+      "code": "sz",
+      "baseline_path": "flags/canonical/301b553fd1b1.svg",
+      "baseline_sha": "301b553fd1b1793328df45bcc85c257b14f941d6",
+      "approved_path": "flags/canonical/301b553fd1b1.svg",
+      "approved_sha": "301b553fd1b1793328df45bcc85c257b14f941d6",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Ethiopia",
+      "code": "et",
+      "baseline_path": "flags/canonical/bd532cc95767.svg",
+      "baseline_sha": "bd532cc95767d7ac0ef4a4fb0a420f34781b68e1",
+      "approved_path": "flags/canonical/bd532cc95767.svg",
+      "approved_sha": "bd532cc95767d7ac0ef4a4fb0a420f34781b68e1",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Fiji",
+      "code": "fj",
+      "baseline_path": "flags/canonical/48e220d5794d.svg",
+      "baseline_sha": "48e220d5794d4aa73401d5d8e865c74f1e731cfd",
+      "approved_path": "flags/canonical/48e220d5794d.svg",
+      "approved_sha": "48e220d5794d4aa73401d5d8e865c74f1e731cfd",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Finland",
+      "code": "fi",
+      "baseline_path": "flags/canonical/56a84df67d9f.svg",
+      "baseline_sha": "56a84df67d9fe18bca5f19769968f4466b15ab85",
+      "approved_path": "flags/canonical/56a84df67d9f.svg",
+      "approved_sha": "56a84df67d9fe18bca5f19769968f4466b15ab85",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "France",
+      "code": "fr",
+      "baseline_path": "flags/canonical/3b0b4a5a4f50.svg",
+      "baseline_sha": "3b0b4a5a4f50cf3f416a901c57ea1156e5a40d4a",
+      "approved_path": "flags/canonical/3b0b4a5a4f50.svg",
+      "approved_sha": "3b0b4a5a4f50cf3f416a901c57ea1156e5a40d4a",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Gabon",
+      "code": "ga",
+      "baseline_path": "flags/canonical/91dabca3b12a.svg",
+      "baseline_sha": "91dabca3b12ae60edde3601ea388dfe5efc17092",
+      "approved_path": "flags/canonical/91dabca3b12a.svg",
+      "approved_sha": "91dabca3b12ae60edde3601ea388dfe5efc17092",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Gambia",
+      "code": "gm",
+      "baseline_path": "flags/canonical/345a2acbca3b.svg",
+      "baseline_sha": "345a2acbca3b8d085ae5a149a95c31070412ef76",
+      "approved_path": "flags/canonical/345a2acbca3b.svg",
+      "approved_sha": "345a2acbca3b8d085ae5a149a95c31070412ef76",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Georgia",
+      "code": "ge",
+      "baseline_path": "flags/canonical/aacef25aa0e4.svg",
+      "baseline_sha": "aacef25aa0e4f7a764e77476ee7af129d7a0f3e2",
+      "approved_path": "flags/canonical/aacef25aa0e4.svg",
+      "approved_sha": "aacef25aa0e4f7a764e77476ee7af129d7a0f3e2",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Germany",
+      "code": "de",
+      "baseline_path": "flags/canonical/d78481062af5.svg",
+      "baseline_sha": "d78481062af54ee4a8c56e2558aa789f92ed854b",
+      "approved_path": "flags/canonical/d78481062af5.svg",
+      "approved_sha": "d78481062af54ee4a8c56e2558aa789f92ed854b",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Ghana",
+      "code": "gh",
+      "baseline_path": "flags/canonical/fa554bf93b48.svg",
+      "baseline_sha": "fa554bf93b48f44d801c1265a6a8dfe7c883f605",
+      "approved_path": "flags/canonical/fa554bf93b48.svg",
+      "approved_sha": "fa554bf93b48f44d801c1265a6a8dfe7c883f605",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Greece",
+      "code": "gr",
+      "baseline_path": "flags/canonical/0aaa9803d00a.svg",
+      "baseline_sha": "0aaa9803d00a07c52480ce7a8eab96b0d75e32c9",
+      "approved_path": "flags/canonical/0aaa9803d00a.svg",
+      "approved_sha": "0aaa9803d00a07c52480ce7a8eab96b0d75e32c9",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Grenada",
+      "code": "gd",
+      "baseline_path": "flags/canonical/e1e6ddb159fd.svg",
+      "baseline_sha": "e1e6ddb159fdbc9bd8238e7b67e551b1d785200e",
+      "approved_path": "flags/canonical/e1e6ddb159fd.svg",
+      "approved_sha": "e1e6ddb159fdbc9bd8238e7b67e551b1d785200e",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Guatemala",
+      "code": "gt",
+      "baseline_path": "flags/canonical/d85131d9e7d5.svg",
+      "baseline_sha": "d85131d9e7d57103e50a73db429cd04104d6b269",
+      "approved_path": "flags/canonical/d85131d9e7d5.svg",
+      "approved_sha": "d85131d9e7d57103e50a73db429cd04104d6b269",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Guinea",
+      "code": "gn",
+      "baseline_path": "flags/canonical/6e665bbf2e07.svg",
+      "baseline_sha": "6e665bbf2e07867b61fb6344f36b57d6c663f22c",
+      "approved_path": "flags/canonical/6e665bbf2e07.svg",
+      "approved_sha": "6e665bbf2e07867b61fb6344f36b57d6c663f22c",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Guinea-Bissau",
+      "code": "gw",
+      "baseline_path": "flags/canonical/b0de0a66401f.svg",
+      "baseline_sha": "b0de0a66401fe81f76a73ae7a285a6ab2437e5ab",
+      "approved_path": "flags/canonical/b0de0a66401f.svg",
+      "approved_sha": "b0de0a66401fe81f76a73ae7a285a6ab2437e5ab",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Guyana",
+      "code": "gy",
+      "baseline_path": "flags/canonical/3fa44bd09d3a.svg",
+      "baseline_sha": "3fa44bd09d3aa8b6d315d96836c0f5d7b8c983f9",
+      "approved_path": "flags/canonical/3fa44bd09d3a.svg",
+      "approved_sha": "3fa44bd09d3aa8b6d315d96836c0f5d7b8c983f9",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Haiti",
+      "code": "ht",
+      "baseline_path": "flags/canonical/a1c3ee4830aa.svg",
+      "baseline_sha": "a1c3ee4830aa427f8aae4f5b532836aa749729d5",
+      "approved_path": "flags/canonical/a1c3ee4830aa.svg",
+      "approved_sha": "a1c3ee4830aa427f8aae4f5b532836aa749729d5",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Honduras",
+      "code": "hn",
+      "baseline_path": "flags/canonical/015a7442e386.svg",
+      "baseline_sha": "015a7442e3866537167f005b7bb339bdbbcca82c",
+      "approved_path": "flags/canonical/015a7442e386.svg",
+      "approved_sha": "015a7442e3866537167f005b7bb339bdbbcca82c",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Hungary",
+      "code": "hu",
+      "baseline_path": "flags/canonical/676fbbfdd013.svg",
+      "baseline_sha": "676fbbfdd0131a99166387a7069ebbef53807bfc",
+      "approved_path": "flags/canonical/676fbbfdd013.svg",
+      "approved_sha": "676fbbfdd0131a99166387a7069ebbef53807bfc",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Iceland",
+      "code": "is",
+      "baseline_path": "flags/canonical/6b3f0a4fbed9.svg",
+      "baseline_sha": "6b3f0a4fbed93016cac8bb10eb710c27de77ee9c",
+      "approved_path": "flags/canonical/6b3f0a4fbed9.svg",
+      "approved_sha": "6b3f0a4fbed93016cac8bb10eb710c27de77ee9c",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "India",
+      "code": "in",
+      "baseline_path": "flags/canonical/0c3c42fc7f4d.svg",
+      "baseline_sha": "0c3c42fc7f4ddc7a318c262b601fb599e5a39a78",
+      "approved_path": "flags/canonical/0c3c42fc7f4d.svg",
+      "approved_sha": "0c3c42fc7f4ddc7a318c262b601fb599e5a39a78",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Indonesia",
+      "code": "id",
+      "baseline_path": "flags/canonical/3b7c8fcfd965.svg",
+      "baseline_sha": "dadcc9be41adba9792c667146f3a247d4e4dfe6f",
+      "approved_path": "flags/canonical/3b7c8fcfd965.svg",
+      "approved_sha": "dadcc9be41adba9792c667146f3a247d4e4dfe6f",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Iran",
+      "code": "ir",
+      "baseline_path": "flags/canonical/ce2513ed9b9e.svg",
+      "baseline_sha": "ce2513ed9b9e2ab0620dfd761d3143669731d085",
+      "approved_path": "flags/canonical/ce2513ed9b9e.svg",
+      "approved_sha": "ce2513ed9b9e2ab0620dfd761d3143669731d085",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Iraq",
+      "code": "iq",
+      "baseline_path": "flags/canonical/5859339fb06a.svg",
+      "baseline_sha": "5859339fb06a5e78a2a60ec18f517723ccc503ed",
+      "approved_path": "flags/canonical/5859339fb06a.svg",
+      "approved_sha": "5859339fb06a5e78a2a60ec18f517723ccc503ed",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Ireland",
+      "code": "ie",
+      "baseline_path": "flags/canonical/e152ca3b7caf.svg",
+      "baseline_sha": "e152ca3b7caf0ddc0f74ffe2d684b4017c2a4dff",
+      "approved_path": "flags/canonical/e152ca3b7caf.svg",
+      "approved_sha": "e152ca3b7caf0ddc0f74ffe2d684b4017c2a4dff",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Israel",
+      "code": "il",
+      "baseline_path": "flags/canonical/e4496f8a1519.svg",
+      "baseline_sha": "e4496f8a15195278407b1e889ff0027cbb9987d7",
+      "approved_path": "flags/canonical/e4496f8a1519.svg",
+      "approved_sha": "e4496f8a15195278407b1e889ff0027cbb9987d7",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Italy",
+      "code": "it",
+      "baseline_path": "flags/canonical/20a8bfdcc802.svg",
+      "baseline_sha": "20a8bfdcc802296c682866e18c41a74fbaa702fd",
+      "approved_path": "flags/canonical/20a8bfdcc802.svg",
+      "approved_sha": "20a8bfdcc802296c682866e18c41a74fbaa702fd",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Jamaica",
+      "code": "jm",
+      "baseline_path": "flags/canonical/18f5e56a74fe.svg",
+      "baseline_sha": "18f5e56a74feae3dbf7cbd40e07a64a43ceead93",
+      "approved_path": "flags/canonical/18f5e56a74fe.svg",
+      "approved_sha": "18f5e56a74feae3dbf7cbd40e07a64a43ceead93",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Japan",
+      "code": "jp",
+      "baseline_path": "flags/canonical/47a0be9df6fd.svg",
+      "baseline_sha": "47a0be9df6fdd8f4ee251fa54a6ed890c01bb85b",
+      "approved_path": "flags/canonical/47a0be9df6fd.svg",
+      "approved_sha": "47a0be9df6fdd8f4ee251fa54a6ed890c01bb85b",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Jordan",
+      "code": "jo",
+      "baseline_path": "flags/canonical/48f9fa55c8ba.svg",
+      "baseline_sha": "48f9fa55c8bad13d1bdadf4f23a3c53b5b9f001d",
+      "approved_path": "flags/canonical/48f9fa55c8ba.svg",
+      "approved_sha": "48f9fa55c8bad13d1bdadf4f23a3c53b5b9f001d",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Kazakhstan",
+      "code": "kz",
+      "baseline_path": "flags/canonical/fe06e48b310e.svg",
+      "baseline_sha": "fe06e48b310ec7819e75e7c56d45e8375637b498",
+      "approved_path": "flags/canonical/fe06e48b310e.svg",
+      "approved_sha": "fe06e48b310ec7819e75e7c56d45e8375637b498",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Kenya",
+      "code": "ke",
+      "baseline_path": "flags/canonical/cb83d9c69163.svg",
+      "baseline_sha": "cb83d9c69163c167bdf30fe096ddecfe1d883668",
+      "approved_path": "flags/canonical/cb83d9c69163.svg",
+      "approved_sha": "cb83d9c69163c167bdf30fe096ddecfe1d883668",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Kiribati",
+      "code": "ki",
+      "baseline_path": "flags/canonical/20373dc92aaf.svg",
+      "baseline_sha": "20373dc92aafdaca46a75fbb3cf1974c907ee9db",
+      "approved_path": "flags/canonical/20373dc92aaf.svg",
+      "approved_sha": "20373dc92aafdaca46a75fbb3cf1974c907ee9db",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Kuwait",
+      "code": "kw",
+      "baseline_path": "flags/canonical/81e8d465a55d.svg",
+      "baseline_sha": "81e8d465a55dd4b32b21938c5330d269b5c60227",
+      "approved_path": "flags/canonical/81e8d465a55d.svg",
+      "approved_sha": "81e8d465a55dd4b32b21938c5330d269b5c60227",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Kyrgyzstan",
+      "code": "kg",
+      "baseline_path": "flags/canonical/e26db95356b6.svg",
+      "baseline_sha": "e26db95356b64999faa48d6b5fca6d8742e7d512",
+      "approved_path": "flags/canonical/e26db95356b6.svg",
+      "approved_sha": "e26db95356b64999faa48d6b5fca6d8742e7d512",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Laos",
+      "code": "la",
+      "baseline_path": "flags/canonical/8891451493b8.svg",
+      "baseline_sha": "8891451493b8e44b6929ee45fe96dcef605f4bf3",
+      "approved_path": "flags/canonical/8891451493b8.svg",
+      "approved_sha": "8891451493b8e44b6929ee45fe96dcef605f4bf3",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Latvia",
+      "code": "lv",
+      "baseline_path": "flags/canonical/2abc969f77b3.svg",
+      "baseline_sha": "2abc969f77b3fce2ae8ef6391954434dd6df4612",
+      "approved_path": "flags/canonical/2abc969f77b3.svg",
+      "approved_sha": "2abc969f77b3fce2ae8ef6391954434dd6df4612",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Lebanon",
+      "code": "lb",
+      "baseline_path": "flags/canonical/bd110983913b.svg",
+      "baseline_sha": "bd110983913bd31e4236125a0d80a943ac4a55b8",
+      "approved_path": "flags/canonical/bd110983913b.svg",
+      "approved_sha": "bd110983913bd31e4236125a0d80a943ac4a55b8",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Lesotho",
+      "code": "ls",
+      "baseline_path": "flags/canonical/a7c01a98ffc7.svg",
+      "baseline_sha": "a7c01a98ffc7cac85a3db0ca42fc8297d7642273",
+      "approved_path": "flags/canonical/a7c01a98ffc7.svg",
+      "approved_sha": "a7c01a98ffc7cac85a3db0ca42fc8297d7642273",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Liberia",
+      "code": "lr",
+      "baseline_path": "flags/canonical/982d20df8596.svg",
+      "baseline_sha": "982d20df8596dc5913161737a082543ee6f198b6",
+      "approved_path": "flags/canonical/982d20df8596.svg",
+      "approved_sha": "982d20df8596dc5913161737a082543ee6f198b6",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Libya",
+      "code": "ly",
+      "baseline_path": "flags/canonical/614e54e95f3a.svg",
+      "baseline_sha": "614e54e95f3ac6017e40558f227182e4bf0c3b2e",
+      "approved_path": "flags/canonical/614e54e95f3a.svg",
+      "approved_sha": "614e54e95f3ac6017e40558f227182e4bf0c3b2e",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Liechtenstein",
+      "code": "li",
+      "baseline_path": "flags/canonical/dbd39d07c88a.svg",
+      "baseline_sha": "dbd39d07c88a365c51ba9c7c3a51bef729ba76be",
+      "approved_path": "flags/canonical/dbd39d07c88a.svg",
+      "approved_sha": "dbd39d07c88a365c51ba9c7c3a51bef729ba76be",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Lithuania",
+      "code": "lt",
+      "baseline_path": "flags/canonical/2df04a720ebc.svg",
+      "baseline_sha": "2df04a720ebc2689efde1cfc24e71d52b7f05a7d",
+      "approved_path": "flags/canonical/2df04a720ebc.svg",
+      "approved_sha": "2df04a720ebc2689efde1cfc24e71d52b7f05a7d",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Luxembourg",
+      "code": "lu",
+      "baseline_path": "flags/canonical/250aa5fb8e23.svg",
+      "baseline_sha": "250aa5fb8e235941bb4884a10a218cfd78e1d060",
+      "approved_path": "flags/canonical/250aa5fb8e23.svg",
+      "approved_sha": "250aa5fb8e235941bb4884a10a218cfd78e1d060",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Madagascar",
+      "code": "mg",
+      "baseline_path": "flags/canonical/5fa2d2440d5b.svg",
+      "baseline_sha": "5fa2d2440d5bfc07bf7863c6c8cbb9648053cc0a",
+      "approved_path": "flags/canonical/5fa2d2440d5b.svg",
+      "approved_sha": "5fa2d2440d5bfc07bf7863c6c8cbb9648053cc0a",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Malawi",
+      "code": "mw",
+      "baseline_path": "flags/canonical/b3445d3d8fb8.svg",
+      "baseline_sha": "b3445d3d8fb8d99c81d5c13e04d8ad7d14e0e837",
+      "approved_path": "flags/canonical/b3445d3d8fb8.svg",
+      "approved_sha": "b3445d3d8fb8d99c81d5c13e04d8ad7d14e0e837",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Malaysia",
+      "code": "my",
+      "baseline_path": "flags/canonical/1c8c684a21de.svg",
+      "baseline_sha": "1c8c684a21dea69e4ba3b9932c453c976fc3926a",
+      "approved_path": "flags/canonical/1c8c684a21de.svg",
+      "approved_sha": "1c8c684a21dea69e4ba3b9932c453c976fc3926a",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Maldives",
+      "code": "mv",
+      "baseline_path": "flags/canonical/68fc6a8ffa13.svg",
+      "baseline_sha": "68fc6a8ffa13cf90f26690487ee844ffac717d36",
+      "approved_path": "flags/canonical/68fc6a8ffa13.svg",
+      "approved_sha": "68fc6a8ffa13cf90f26690487ee844ffac717d36",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Mali",
+      "code": "ml",
+      "baseline_path": "flags/canonical/6f6b71695cbb.svg",
+      "baseline_sha": "6f6b71695cbb3cb3f00e74d825faf95999fe768e",
+      "approved_path": "flags/canonical/6f6b71695cbb.svg",
+      "approved_sha": "6f6b71695cbb3cb3f00e74d825faf95999fe768e",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Malta",
+      "code": "mt",
+      "baseline_path": "flags/canonical/64b056639a1c.svg",
+      "baseline_sha": "64b056639a1c5b841299cba87a062316169a944d",
+      "approved_path": "flags/canonical/64b056639a1c.svg",
+      "approved_sha": "64b056639a1c5b841299cba87a062316169a944d",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Marshall Islands",
+      "code": "mh",
+      "baseline_path": "flags/canonical/d5d390cf8334.svg",
+      "baseline_sha": "d5d390cf8334263739d2ad9e0ff726084eeb3895",
+      "approved_path": "flags/canonical/d5d390cf8334.svg",
+      "approved_sha": "d5d390cf8334263739d2ad9e0ff726084eeb3895",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Mauritania",
+      "code": "mr",
+      "baseline_path": "flags/canonical/9083df9c4801.svg",
+      "baseline_sha": "9083df9c48019b097c797df7d96f6625f25d2250",
+      "approved_path": "flags/canonical/9083df9c4801.svg",
+      "approved_sha": "9083df9c48019b097c797df7d96f6625f25d2250",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Mauritius",
+      "code": "mu",
+      "baseline_path": "flags/canonical/640237947144.svg",
+      "baseline_sha": "640237947144bb275420068be112bb73557b1746",
+      "approved_path": "flags/canonical/640237947144.svg",
+      "approved_sha": "640237947144bb275420068be112bb73557b1746",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Mexico",
+      "code": "mx",
+      "baseline_path": "flags/canonical/e3ec2bc596c0.svg",
+      "baseline_sha": "e3ec2bc596c05ef55ee501047b768a1702976e45",
+      "approved_path": "flags/canonical/e3ec2bc596c0.svg",
+      "approved_sha": "e3ec2bc596c05ef55ee501047b768a1702976e45",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Micronesia",
+      "code": "fm",
+      "baseline_path": "flags/canonical/0955e18724a4.svg",
+      "baseline_sha": "0955e18724a4658f836407cb64b7283bf253348d",
+      "approved_path": "flags/canonical/0955e18724a4.svg",
+      "approved_sha": "0955e18724a4658f836407cb64b7283bf253348d",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Moldova",
+      "code": "md",
+      "baseline_path": "flags/canonical/1eeda9f6de99.svg",
+      "baseline_sha": "1eeda9f6de99833f211893f5ab0dd6114b279d7a",
+      "approved_path": "flags/canonical/1eeda9f6de99.svg",
+      "approved_sha": "1eeda9f6de99833f211893f5ab0dd6114b279d7a",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Monaco",
+      "code": "mc",
+      "baseline_path": "flags/canonical/727243300cad.svg",
+      "baseline_sha": "727243300cad43af3571287dbe15a56a4fd8acb3",
+      "approved_path": "flags/canonical/727243300cad.svg",
+      "approved_sha": "727243300cad43af3571287dbe15a56a4fd8acb3",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Mongolia",
+      "code": "mn",
+      "baseline_path": "flags/canonical/6a38a71fcf6c.svg",
+      "baseline_sha": "6a38a71fcf6c712461a5e85f6133bb365ae2a1bb",
+      "approved_path": "flags/canonical/6a38a71fcf6c.svg",
+      "approved_sha": "6a38a71fcf6c712461a5e85f6133bb365ae2a1bb",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Montenegro",
+      "code": "me",
+      "baseline_path": "flags/canonical/a99ab47b06cb.svg",
+      "baseline_sha": "a99ab47b06cb9ddef2efcde57c129bc6043f125a",
+      "approved_path": "flags/canonical/a99ab47b06cb.svg",
+      "approved_sha": "a99ab47b06cb9ddef2efcde57c129bc6043f125a",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Morocco",
+      "code": "ma",
+      "baseline_path": "flags/canonical/7ce56eff707c.svg",
+      "baseline_sha": "7ce56eff707c288edbe3071bd8cb495c74dd307c",
+      "approved_path": "flags/canonical/7ce56eff707c.svg",
+      "approved_sha": "7ce56eff707c288edbe3071bd8cb495c74dd307c",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Mozambique",
+      "code": "mz",
+      "baseline_path": "flags/canonical/439f52520f47.svg",
+      "baseline_sha": "439f52520f47bd0ff1c0bac5838a6425efa8d088",
+      "approved_path": "flags/canonical/439f52520f47.svg",
+      "approved_sha": "439f52520f47bd0ff1c0bac5838a6425efa8d088",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Myanmar",
+      "code": "mm",
+      "baseline_path": "flags/canonical/42b4dee2b8cc.svg",
+      "baseline_sha": "42b4dee2b8ccb00e6dc5817cae1e73e18d1ab46a",
+      "approved_path": "flags/canonical/42b4dee2b8cc.svg",
+      "approved_sha": "42b4dee2b8ccb00e6dc5817cae1e73e18d1ab46a",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Namibia",
+      "code": "na",
+      "baseline_path": "flags/canonical/35b9f783e155.svg",
+      "baseline_sha": "35b9f783e155a4e380086dc7a8f34ad46f47963d",
+      "approved_path": "flags/canonical/35b9f783e155.svg",
+      "approved_sha": "35b9f783e155a4e380086dc7a8f34ad46f47963d",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Nauru",
+      "code": "nr",
+      "baseline_path": "flags/canonical/ff394c411211.svg",
+      "baseline_sha": "ff394c411211b0739c3c0f4bb19a1ea2a369ee36",
+      "approved_path": "flags/canonical/ff394c411211.svg",
+      "approved_sha": "ff394c411211b0739c3c0f4bb19a1ea2a369ee36",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Nepal",
+      "code": "np",
+      "baseline_path": "flags/canonical/bab95f2ae6e9.svg",
+      "baseline_sha": "bab95f2ae6e95d7f3e5ca5cb50f528a8c9cf2a65",
+      "approved_path": "flags/canonical/bab95f2ae6e9.svg",
+      "approved_sha": "bab95f2ae6e95d7f3e5ca5cb50f528a8c9cf2a65",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Netherlands",
+      "code": "nl",
+      "baseline_path": "flags/canonical/808dd4442f9b.svg",
+      "baseline_sha": "808dd4442f9be60fc9daf6fb539bbd593cbf18ff",
+      "approved_path": "flags/canonical/808dd4442f9b.svg",
+      "approved_sha": "808dd4442f9be60fc9daf6fb539bbd593cbf18ff",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "New Zealand",
+      "code": "nz",
+      "baseline_path": "flags/canonical/935d8a749d94.svg",
+      "baseline_sha": "935d8a749d943341ee885010bf1c31bd59809ab3",
+      "approved_path": "flags/canonical/935d8a749d94.svg",
+      "approved_sha": "935d8a749d943341ee885010bf1c31bd59809ab3",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Nicaragua",
+      "code": "ni",
+      "baseline_path": "flags/canonical/591310eaad89.svg",
+      "baseline_sha": "591310eaad897311cb80ea5e6db3418715c3c233",
+      "approved_path": "flags/canonical/591310eaad89.svg",
+      "approved_sha": "591310eaad897311cb80ea5e6db3418715c3c233",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Niger",
+      "code": "ne",
+      "baseline_path": "flags/canonical/39a82b827744.svg",
+      "baseline_sha": "39a82b827744d08b7013215ba2f139c9180d1bf7",
+      "approved_path": "flags/canonical/39a82b827744.svg",
+      "approved_sha": "39a82b827744d08b7013215ba2f139c9180d1bf7",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Nigeria",
+      "code": "ng",
+      "baseline_path": "flags/canonical/a48c8e88a1a1.svg",
+      "baseline_sha": "a48c8e88a1a1d1a2d8c14af7cf061704b3d820d8",
+      "approved_path": "flags/canonical/a48c8e88a1a1.svg",
+      "approved_sha": "a48c8e88a1a1d1a2d8c14af7cf061704b3d820d8",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "North Korea",
+      "code": "kp",
+      "baseline_path": "flags/canonical/ad1b713f16ec.svg",
+      "baseline_sha": "ad1b713f16ecc8b1bc06a391568ded01f627d73d",
+      "approved_path": "flags/canonical/74058db1019b.svg",
+      "approved_sha": "74058db1019b8d3cce3b7e32d3c2c7eca5b0d70c",
+      "decision": "owner_approved_exact_reviewed_candidate",
+      "approved_sha256": "0d8021dcac4c1977c37a64f6614081a782879489e0f85f47b37051bcecb8677e",
+      "review_png": "review-png/kp-candidate.png",
+      "png_sha256": "f04a1e923ef96776e6fe14b1dcc78b1483aae6877acefa0a75d34eed7453b045",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_North_Korea_%28Naenara_Oct_2026%29.svg"
+    },
+    {
+      "country": "North Macedonia",
+      "code": "mk",
+      "baseline_path": "flags/canonical/be6c69df3f38.svg",
+      "baseline_sha": "be6c69df3f388f0ef8cc8a3ea0d2cf360c4a87c4",
+      "approved_path": "flags/canonical/be6c69df3f38.svg",
+      "approved_sha": "be6c69df3f388f0ef8cc8a3ea0d2cf360c4a87c4",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Norway",
+      "code": "no",
+      "baseline_path": "flags/canonical/2e42bd8e0f09.svg",
+      "baseline_sha": "2e42bd8e0f09e2105928aeea6c60963d9a8a0bf6",
+      "approved_path": "flags/canonical/2e42bd8e0f09.svg",
+      "approved_sha": "2e42bd8e0f09e2105928aeea6c60963d9a8a0bf6",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Oman",
+      "code": "om",
+      "baseline_path": "flags/canonical/8499213a70b3.svg",
+      "baseline_sha": "8499213a70b3d1bdb79d0abee0587b32aa9f3bec",
+      "approved_path": "flags/canonical/ecd5688c31bd.svg",
+      "approved_sha": "ecd5688c31bd44f497110f9d486e450ec7b405cc",
+      "decision": "owner_approved_exact_reviewed_candidate",
+      "approved_sha256": "ca68793d367db97c586ef2aebe05cba35a4f2f0668cb43357bc7c9986562e45e",
+      "review_png": "review-png/om-candidate.png",
+      "png_sha256": "074108ef2ea263aa503a8b7d957158aec9efbfe3ed016d6c9019bd30d859e37f",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/Flag_of_Oman_2026.svg"
+    },
+    {
+      "country": "Pakistan",
+      "code": "pk",
+      "baseline_path": "flags/canonical/63294280c0bd.svg",
+      "baseline_sha": "63294280c0bd9da044a7b12730cf5727a9cb8a98",
+      "approved_path": "flags/canonical/63294280c0bd.svg",
+      "approved_sha": "63294280c0bd9da044a7b12730cf5727a9cb8a98",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Palau",
+      "code": "pw",
+      "baseline_path": "flags/canonical/9f89c5f1483c.svg",
+      "baseline_sha": "9f89c5f1483ca787a33689352bb9ffdc1f612522",
+      "approved_path": "flags/canonical/9f89c5f1483c.svg",
+      "approved_sha": "9f89c5f1483ca787a33689352bb9ffdc1f612522",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Palestine",
+      "code": "ps",
+      "baseline_path": "flags/canonical/362d4359ba9e.svg",
+      "baseline_sha": "362d4359ba9e4c311c344b30347b150b3e47fc66",
+      "approved_path": "flags/canonical/362d4359ba9e.svg",
+      "approved_sha": "362d4359ba9e4c311c344b30347b150b3e47fc66",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Panama",
+      "code": "pa",
+      "baseline_path": "flags/canonical/e2b8e89aa447.svg",
+      "baseline_sha": "e2b8e89aa4473f27d37efeae39677bca19b91e77",
+      "approved_path": "flags/canonical/e2b8e89aa447.svg",
+      "approved_sha": "e2b8e89aa4473f27d37efeae39677bca19b91e77",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Papua New Guinea",
+      "code": "pg",
+      "baseline_path": "flags/canonical/7b7e77aad4a5.svg",
+      "baseline_sha": "7b7e77aad4a512ca0f47d050f6c89d627a47d352",
+      "approved_path": "flags/canonical/7b7e77aad4a5.svg",
+      "approved_sha": "7b7e77aad4a512ca0f47d050f6c89d627a47d352",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Paraguay",
+      "code": "py",
+      "baseline_path": "flags/canonical/abccd87994c0.svg",
+      "baseline_sha": "abccd87994c05b81c6fa410bc5fa7b9312675127",
+      "approved_path": "flags/canonical/abccd87994c0.svg",
+      "approved_sha": "abccd87994c05b81c6fa410bc5fa7b9312675127",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Peru",
+      "code": "pe",
+      "baseline_path": "flags/canonical/6782f787bde0.svg",
+      "baseline_sha": "6782f787bde08422d4774a9f452790c945de0a8f",
+      "approved_path": "flags/canonical/6782f787bde0.svg",
+      "approved_sha": "6782f787bde08422d4774a9f452790c945de0a8f",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Philippines",
+      "code": "ph",
+      "baseline_path": "flags/canonical/b910e24cd229.svg",
+      "baseline_sha": "b910e24cd2292aacdab5731a0ddf17e3f6b42304",
+      "approved_path": "flags/canonical/b910e24cd229.svg",
+      "approved_sha": "b910e24cd2292aacdab5731a0ddf17e3f6b42304",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Poland",
+      "code": "pl",
+      "baseline_path": "flags/canonical/c0236c6a9b1a.svg",
+      "baseline_sha": "c0236c6a9b1adf5608de497e04f20f891e8cb500",
+      "approved_path": "flags/canonical/c0236c6a9b1a.svg",
+      "approved_sha": "c0236c6a9b1adf5608de497e04f20f891e8cb500",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Portugal",
+      "code": "pt",
+      "baseline_path": "flags/canonical/2767cd4e9faa.svg",
+      "baseline_sha": "2767cd4e9faa0beec0593e039b899f78c1831fcb",
+      "approved_path": "flags/canonical/2767cd4e9faa.svg",
+      "approved_sha": "2767cd4e9faa0beec0593e039b899f78c1831fcb",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Qatar",
+      "code": "qa",
+      "baseline_path": "flags/canonical/901f3fa761a3.svg",
+      "baseline_sha": "901f3fa761a3b90598f952e7a321ad71ca7e793d",
+      "approved_path": "flags/canonical/901f3fa761a3.svg",
+      "approved_sha": "901f3fa761a3b90598f952e7a321ad71ca7e793d",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Republic of the Congo",
+      "code": "cg",
+      "baseline_path": "flags/canonical/b65d70c32ac5.svg",
+      "baseline_sha": "b65d70c32ac5e1a00885f95f7a7a577e1158579f",
+      "approved_path": "flags/canonical/b65d70c32ac5.svg",
+      "approved_sha": "b65d70c32ac5e1a00885f95f7a7a577e1158579f",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Romania",
+      "code": "ro",
+      "baseline_path": "flags/canonical/b7ace144b293.svg",
+      "baseline_sha": "b7ace144b293545b86e850738e5209a503650072",
+      "approved_path": "flags/canonical/b7ace144b293.svg",
+      "approved_sha": "b7ace144b293545b86e850738e5209a503650072",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Russia",
+      "code": "ru",
+      "baseline_path": "flags/canonical/9c27e32de24a.svg",
+      "baseline_sha": "9c27e32de24a2b5c3b930b1e399174d0cfb6a812",
+      "approved_path": "flags/canonical/9c27e32de24a.svg",
+      "approved_sha": "9c27e32de24a2b5c3b930b1e399174d0cfb6a812",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Rwanda",
+      "code": "rw",
+      "baseline_path": "flags/canonical/2b3b119d0f97.svg",
+      "baseline_sha": "2b3b119d0f9767a3c38a548b40ccca434cf9082b",
+      "approved_path": "flags/canonical/2b3b119d0f97.svg",
+      "approved_sha": "2b3b119d0f9767a3c38a548b40ccca434cf9082b",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Saint Kitts and Nevis",
+      "code": "kn",
+      "baseline_path": "flags/canonical/31975f095ff2.svg",
+      "baseline_sha": "31975f095ff2902b63c5da540934f893c5642ed3",
+      "approved_path": "flags/canonical/31975f095ff2.svg",
+      "approved_sha": "31975f095ff2902b63c5da540934f893c5642ed3",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Saint Lucia",
+      "code": "lc",
+      "baseline_path": "flags/canonical/683e5e0526f9.svg",
+      "baseline_sha": "683e5e0526f9728c3b1914510a080fc379781fed",
+      "approved_path": "flags/canonical/683e5e0526f9.svg",
+      "approved_sha": "683e5e0526f9728c3b1914510a080fc379781fed",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Saint Vincent and the Grenadines",
+      "code": "vc",
+      "baseline_path": "flags/canonical/d76cef89a97c.svg",
+      "baseline_sha": "d76cef89a97c2a701d849d2c37b0ae4fe05c5e94",
+      "approved_path": "flags/canonical/d76cef89a97c.svg",
+      "approved_sha": "d76cef89a97c2a701d849d2c37b0ae4fe05c5e94",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Samoa",
+      "code": "ws",
+      "baseline_path": "flags/canonical/407ace8a6d9d.svg",
+      "baseline_sha": "407ace8a6d9d5fee9418d514a7ddb5da50ce43ca",
+      "approved_path": "flags/canonical/407ace8a6d9d.svg",
+      "approved_sha": "407ace8a6d9d5fee9418d514a7ddb5da50ce43ca",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "San Marino",
+      "code": "sm",
+      "baseline_path": "flags/canonical/6a918d76bcea.svg",
+      "baseline_sha": "6a918d76bceaea2075193ac740c7efb0c402c844",
+      "approved_path": "flags/canonical/6a918d76bcea.svg",
+      "approved_sha": "6a918d76bceaea2075193ac740c7efb0c402c844",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Sao Tome and Principe",
+      "code": "st",
+      "baseline_path": "flags/canonical/0cc87d4185f8.svg",
+      "baseline_sha": "0cc87d4185f89dd1c2d611fe8f2829a6f7ff471e",
+      "approved_path": "flags/canonical/0cc87d4185f8.svg",
+      "approved_sha": "0cc87d4185f89dd1c2d611fe8f2829a6f7ff471e",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Saudi Arabia",
+      "code": "sa",
+      "baseline_path": "flags/canonical/596cf48bb7b6.svg",
+      "baseline_sha": "596cf48bb7b6005ba3fb4da6d9d6ae0b6451fa0b",
+      "approved_path": "flags/canonical/596cf48bb7b6.svg",
+      "approved_sha": "596cf48bb7b6005ba3fb4da6d9d6ae0b6451fa0b",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Senegal",
+      "code": "sn",
+      "baseline_path": "flags/canonical/7c0673d6d66d.svg",
+      "baseline_sha": "7c0673d6d66d4260fd768deb8807b2ac72de7370",
+      "approved_path": "flags/canonical/7c0673d6d66d.svg",
+      "approved_sha": "7c0673d6d66d4260fd768deb8807b2ac72de7370",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Serbia",
+      "code": "rs",
+      "baseline_path": "flags/canonical/eaa2257469aa.svg",
+      "baseline_sha": "eaa2257469aac6de1774e8908c8ac84574f90d8b",
+      "approved_path": "flags/canonical/eaa2257469aa.svg",
+      "approved_sha": "eaa2257469aac6de1774e8908c8ac84574f90d8b",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Seychelles",
+      "code": "sc",
+      "baseline_path": "flags/canonical/1143c15d91c2.svg",
+      "baseline_sha": "1143c15d91c200bf0b06b922a2deb554c14617de",
+      "approved_path": "flags/canonical/1143c15d91c2.svg",
+      "approved_sha": "1143c15d91c200bf0b06b922a2deb554c14617de",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Sierra Leone",
+      "code": "sl",
+      "baseline_path": "flags/canonical/a07baf75b40f.svg",
+      "baseline_sha": "a07baf75b40f2cbd4fc060ecf2043590c63146d1",
+      "approved_path": "flags/canonical/a07baf75b40f.svg",
+      "approved_sha": "a07baf75b40f2cbd4fc060ecf2043590c63146d1",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Singapore",
+      "code": "sg",
+      "baseline_path": "flags/canonical/a34d2de2ca05.svg",
+      "baseline_sha": "a34d2de2ca05297ab63bd88850dee3501d67a099",
+      "approved_path": "flags/canonical/a34d2de2ca05.svg",
+      "approved_sha": "a34d2de2ca05297ab63bd88850dee3501d67a099",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Slovakia",
+      "code": "sk",
+      "baseline_path": "flags/canonical/fd45b3a861bc.svg",
+      "baseline_sha": "fd45b3a861bcc8145222fd87383119dc98c01674",
+      "approved_path": "flags/canonical/fd45b3a861bc.svg",
+      "approved_sha": "fd45b3a861bcc8145222fd87383119dc98c01674",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Slovenia",
+      "code": "si",
+      "baseline_path": "flags/canonical/a66a590bbec5.svg",
+      "baseline_sha": "a66a590bbec5d8652e5989484db59240a4305f11",
+      "approved_path": "flags/canonical/a66a590bbec5.svg",
+      "approved_sha": "a66a590bbec5d8652e5989484db59240a4305f11",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Solomon Islands",
+      "code": "sb",
+      "baseline_path": "flags/canonical/f6961fe07191.svg",
+      "baseline_sha": "f6961fe07191b8772ce3ee0db45b3dba78492c83",
+      "approved_path": "flags/canonical/f6961fe07191.svg",
+      "approved_sha": "f6961fe07191b8772ce3ee0db45b3dba78492c83",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Somalia",
+      "code": "so",
+      "baseline_path": "flags/canonical/10268f63aa69.svg",
+      "baseline_sha": "10268f63aa69ed7093ebd2d32d2c4d75105b5aa7",
+      "approved_path": "flags/canonical/10268f63aa69.svg",
+      "approved_sha": "10268f63aa69ed7093ebd2d32d2c4d75105b5aa7",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "South Africa",
+      "code": "za",
+      "baseline_path": "flags/canonical/d563adb90c0c.svg",
+      "baseline_sha": "d563adb90c0c20b32d666b9903b8ad88722f1372",
+      "approved_path": "flags/canonical/d563adb90c0c.svg",
+      "approved_sha": "d563adb90c0c20b32d666b9903b8ad88722f1372",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "South Korea",
+      "code": "kr",
+      "baseline_path": "flags/canonical/6947eab2b390.svg",
+      "baseline_sha": "6947eab2b3902872175f81d84f6966e170083c0d",
+      "approved_path": "flags/canonical/887b061d931f.svg",
+      "approved_sha": "887b061d931ff293faa303ef475d4362339d7003",
+      "decision": "owner_approved_exact_reviewed_candidate",
+      "approved_sha256": "ae331ce967ae5717dd34ba72c22f25e52069e65534e1c05192eb8fd19c336859",
+      "review_png": "review-png/kr-candidate.png",
+      "png_sha256": "e180a4b16517077b553fa29f4588c1effa99c8f248b5e370cae7be6a1314bc4f",
+      "source": "flags/canonical/887b061d931f.svg"
+    },
+    {
+      "country": "South Sudan",
+      "code": "ss",
+      "baseline_path": "flags/canonical/98419c86a93c.svg",
+      "baseline_sha": "98419c86a93c98585c8ba372ac96b0e056970431",
+      "approved_path": "flags/canonical/98419c86a93c.svg",
+      "approved_sha": "98419c86a93c98585c8ba372ac96b0e056970431",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Spain",
+      "code": "es",
+      "baseline_path": "flags/canonical/42567b97e5fd.svg",
+      "baseline_sha": "42567b97e5fd3dcbfd29f78349ad92c22b287760",
+      "approved_path": "flags/canonical/42567b97e5fd.svg",
+      "approved_sha": "42567b97e5fd3dcbfd29f78349ad92c22b287760",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Sri Lanka",
+      "code": "lk",
+      "baseline_path": "flags/canonical/f8956025563f.svg",
+      "baseline_sha": "f8956025563fb4e08a73122c1b17f5cc5da4ac3b",
+      "approved_path": "flags/canonical/f8956025563f.svg",
+      "approved_sha": "f8956025563fb4e08a73122c1b17f5cc5da4ac3b",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Sudan",
+      "code": "sd",
+      "baseline_path": "flags/canonical/806747b8b097.svg",
+      "baseline_sha": "806747b8b09745a546304e7c285442c74108eaba",
+      "approved_path": "flags/canonical/806747b8b097.svg",
+      "approved_sha": "806747b8b09745a546304e7c285442c74108eaba",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Suriname",
+      "code": "sr",
+      "baseline_path": "flags/canonical/5e71c400262b.svg",
+      "baseline_sha": "5e71c400262bac42b8f8fdd36c9a789e78c5a13b",
+      "approved_path": "flags/canonical/5e71c400262b.svg",
+      "approved_sha": "5e71c400262bac42b8f8fdd36c9a789e78c5a13b",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Sweden",
+      "code": "se",
+      "baseline_path": "flags/canonical/8ba745acaf22.svg",
+      "baseline_sha": "8ba745acaf2231a519e658852e8ef874dbeb8dc7",
+      "approved_path": "flags/canonical/8ba745acaf22.svg",
+      "approved_sha": "8ba745acaf2231a519e658852e8ef874dbeb8dc7",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Switzerland",
+      "code": "ch",
+      "baseline_path": "flags/canonical/b42d6709cfaf.svg",
+      "baseline_sha": "b42d6709cfaf22e773bc7aa5da7095eff742873e",
+      "approved_path": "flags/canonical/b42d6709cfaf.svg",
+      "approved_sha": "b42d6709cfaf22e773bc7aa5da7095eff742873e",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Syria",
+      "code": "sy",
+      "baseline_path": "flags/canonical/30e78c116f91.svg",
+      "baseline_sha": "30e78c116f91f38b7c5198d2b7e7ab7acdb18a2f",
+      "approved_path": "flags/canonical/30e78c116f91.svg",
+      "approved_sha": "30e78c116f91f38b7c5198d2b7e7ab7acdb18a2f",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Tajikistan",
+      "code": "tj",
+      "baseline_path": "flags/canonical/f4ec87c09010.svg",
+      "baseline_sha": "f4ec87c0901076a58132553825ab68c873908e05",
+      "approved_path": "flags/canonical/f4ec87c09010.svg",
+      "approved_sha": "f4ec87c0901076a58132553825ab68c873908e05",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Tanzania",
+      "code": "tz",
+      "baseline_path": "flags/canonical/668eaa13f61f.svg",
+      "baseline_sha": "668eaa13f61f6b08e35d3823c5ae1d48d2ddec22",
+      "approved_path": "flags/canonical/668eaa13f61f.svg",
+      "approved_sha": "668eaa13f61f6b08e35d3823c5ae1d48d2ddec22",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Thailand",
+      "code": "th",
+      "baseline_path": "flags/canonical/277033a3c63a.svg",
+      "baseline_sha": "277033a3c63a7fab8a2138d618d02d76f5e57005",
+      "approved_path": "flags/canonical/277033a3c63a.svg",
+      "approved_sha": "277033a3c63a7fab8a2138d618d02d76f5e57005",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Timor-Leste",
+      "code": "tl",
+      "baseline_path": "flags/canonical/f7ade74c4493.svg",
+      "baseline_sha": "f7ade74c4493e896dc0e3f6f4138f2a84637b657",
+      "approved_path": "flags/canonical/f7ade74c4493.svg",
+      "approved_sha": "f7ade74c4493e896dc0e3f6f4138f2a84637b657",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Togo",
+      "code": "tg",
+      "baseline_path": "flags/canonical/8bae73e30ebe.svg",
+      "baseline_sha": "8bae73e30ebea33c31b64336076e6baa90fe600a",
+      "approved_path": "flags/canonical/8bae73e30ebe.svg",
+      "approved_sha": "8bae73e30ebea33c31b64336076e6baa90fe600a",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Tonga",
+      "code": "to",
+      "baseline_path": "flags/canonical/ff75eebc62ca.svg",
+      "baseline_sha": "ff75eebc62cae14b41d40420da87ff4ac22fd9fe",
+      "approved_path": "flags/canonical/ff75eebc62ca.svg",
+      "approved_sha": "ff75eebc62cae14b41d40420da87ff4ac22fd9fe",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "code": "tt",
+      "baseline_path": "flags/canonical/1abc95ebadd9.svg",
+      "baseline_sha": "1abc95ebadd9922de981c8b697189d5d355fff16",
+      "approved_path": "flags/canonical/1abc95ebadd9.svg",
+      "approved_sha": "1abc95ebadd9922de981c8b697189d5d355fff16",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Tunisia",
+      "code": "tn",
+      "baseline_path": "flags/canonical/b3a8deae1f4b.svg",
+      "baseline_sha": "b3a8deae1f4b65408c62431f9a2fc3b0d369a330",
+      "approved_path": "flags/canonical/b3a8deae1f4b.svg",
+      "approved_sha": "b3a8deae1f4b65408c62431f9a2fc3b0d369a330",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Turkey",
+      "code": "tr",
+      "baseline_path": "flags/canonical/fd6d7865d417.svg",
+      "baseline_sha": "fd6d7865d4174dac65c787f6a26923ce4402807c",
+      "approved_path": "flags/canonical/fd6d7865d417.svg",
+      "approved_sha": "fd6d7865d4174dac65c787f6a26923ce4402807c",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Turkmenistan",
+      "code": "tm",
+      "baseline_path": "flags/canonical/78db4a9a319c.svg",
+      "baseline_sha": "78db4a9a319c9efddc47c8165948fd865564f566",
+      "approved_path": "flags/canonical/78db4a9a319c.svg",
+      "approved_sha": "78db4a9a319c9efddc47c8165948fd865564f566",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Tuvalu",
+      "code": "tv",
+      "baseline_path": "flags/canonical/72039f4f8960.svg",
+      "baseline_sha": "72039f4f8960b546f93ef331ba2133fbd4df2907",
+      "approved_path": "flags/canonical/72039f4f8960.svg",
+      "approved_sha": "72039f4f8960b546f93ef331ba2133fbd4df2907",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Uganda",
+      "code": "ug",
+      "baseline_path": "flags/canonical/520eee5c7c1f.svg",
+      "baseline_sha": "520eee5c7c1f005c971bd114302f9cb0b844e8fa",
+      "approved_path": "flags/canonical/520eee5c7c1f.svg",
+      "approved_sha": "520eee5c7c1f005c971bd114302f9cb0b844e8fa",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Ukraine",
+      "code": "ua",
+      "baseline_path": "flags/canonical/03daa196837a.svg",
+      "baseline_sha": "03daa196837a4c6194ee0d015a866943bc859079",
+      "approved_path": "flags/canonical/03daa196837a.svg",
+      "approved_sha": "03daa196837a4c6194ee0d015a866943bc859079",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "United Arab Emirates",
+      "code": "ae",
+      "baseline_path": "flags/canonical/651ac8523d3d.svg",
+      "baseline_sha": "651ac8523d3d933827ccfbdf5dfd598e65bad442",
+      "approved_path": "flags/canonical/651ac8523d3d.svg",
+      "approved_sha": "651ac8523d3d933827ccfbdf5dfd598e65bad442",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "United Kingdom",
+      "code": "gb",
+      "baseline_path": "flags/canonical/799138319d84.svg",
+      "baseline_sha": "799138319d8446a6407a3448185559f20b9e3415",
+      "approved_path": "flags/canonical/799138319d84.svg",
+      "approved_sha": "799138319d8446a6407a3448185559f20b9e3415",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "United States",
+      "code": "us",
+      "baseline_path": "flags/canonical/e9d810b24299.svg",
+      "baseline_sha": "e9d810b2429938ff175bfcbab74b436103ec7e0f",
+      "approved_path": "flags/canonical/e9d810b24299.svg",
+      "approved_sha": "e9d810b2429938ff175bfcbab74b436103ec7e0f",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Uruguay",
+      "code": "uy",
+      "baseline_path": "flags/canonical/68d0cf3d0cb4.svg",
+      "baseline_sha": "68d0cf3d0cb45cf484ffa1747e597c5113503e5a",
+      "approved_path": "flags/canonical/68d0cf3d0cb4.svg",
+      "approved_sha": "68d0cf3d0cb45cf484ffa1747e597c5113503e5a",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Uzbekistan",
+      "code": "uz",
+      "baseline_path": "flags/canonical/0ccca1b1b4aa.svg",
+      "baseline_sha": "0ccca1b1b4aa9cfaf14911a49e5a89dfac314d14",
+      "approved_path": "flags/canonical/0ccca1b1b4aa.svg",
+      "approved_sha": "0ccca1b1b4aa9cfaf14911a49e5a89dfac314d14",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Vanuatu",
+      "code": "vu",
+      "baseline_path": "flags/canonical/326d29e9dc94.svg",
+      "baseline_sha": "326d29e9dc9409cd14819613c247f4b52b296168",
+      "approved_path": "flags/canonical/326d29e9dc94.svg",
+      "approved_sha": "326d29e9dc9409cd14819613c247f4b52b296168",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Vatican City",
+      "code": "va",
+      "baseline_path": "flags/canonical/d59f538bbd60.svg",
+      "baseline_sha": "d59f538bbd607089248a6a236d3cc36a575dfde8",
+      "approved_path": "flags/canonical/d59f538bbd60.svg",
+      "approved_sha": "d59f538bbd607089248a6a236d3cc36a575dfde8",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Venezuela",
+      "code": "ve",
+      "baseline_path": "flags/canonical/b591b73011b9.svg",
+      "baseline_sha": "b591b73011b9b2c8e7d786791c6e4ce5accee78b",
+      "approved_path": "flags/canonical/b591b73011b9.svg",
+      "approved_sha": "b591b73011b9b2c8e7d786791c6e4ce5accee78b",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Vietnam",
+      "code": "vn",
+      "baseline_path": "flags/canonical/7e4bac8f4acf.svg",
+      "baseline_sha": "7e4bac8f4acf3a8dc4cda58e9a3696ca65f8e91e",
+      "approved_path": "flags/canonical/7e4bac8f4acf.svg",
+      "approved_sha": "7e4bac8f4acf3a8dc4cda58e9a3696ca65f8e91e",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Yemen",
+      "code": "ye",
+      "baseline_path": "flags/canonical/1c9e6d6392f8.svg",
+      "baseline_sha": "1c9e6d6392f8e8824b2822e8a5d1a8a33150c16e",
+      "approved_path": "flags/canonical/1c9e6d6392f8.svg",
+      "approved_sha": "1c9e6d6392f8e8824b2822e8a5d1a8a33150c16e",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Zambia",
+      "code": "zm",
+      "baseline_path": "flags/canonical/1ffa9cd381bd.svg",
+      "baseline_sha": "1ffa9cd381bd691effdf0c2f84027943a5ecbb0d",
+      "approved_path": "flags/canonical/1ffa9cd381bd.svg",
+      "approved_sha": "1ffa9cd381bd691effdf0c2f84027943a5ecbb0d",
+      "decision": "retain_last_championship_artwork"
+    },
+    {
+      "country": "Zimbabwe",
+      "code": "zw",
+      "baseline_path": "flags/canonical/9b63c0a494ce.svg",
+      "baseline_sha": "9b63c0a494ce767d26d4b6ad1bef43a812635086",
+      "approved_path": "flags/canonical/9b63c0a494ce.svg",
+      "approved_sha": "9b63c0a494ce767d26d4b6ad1bef43a812635086",
+      "decision": "retain_last_championship_artwork"
+    }
+  ]
+}
