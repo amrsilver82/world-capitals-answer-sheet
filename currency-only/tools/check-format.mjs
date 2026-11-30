@@ -507,6 +507,11 @@ check((read("currency-only/reports/edition-1/batch19.html").match(/<article clas
 check(read("currency-only/reports/edition-1/batch19.html").includes('href="../../../currency-only/batch20.html"'),"Batch19 next button");
 check(read("currency-only/reports/edition-1/batch19.html").includes("132/189")&&read("currency-only/reports/edition-1/batch19.html").includes("139/189"),"Batch19 score");
 
+
+check((read("currency-only/reports/edition-1/batch20.html").match(/<article class="card">/g)||[]).length===5,"Final Batch20 report cards");
+check(read("currency-only/reports/edition-1/batch20.html").includes('href="championship.html"')&&read("currency-only/reports/edition-1/batch20.html").includes("136/194")&&read("currency-only/reports/edition-1/batch20.html").includes("143.5/194"),"Final Batch20 score and summary link");
+check(read("currency-only/reports/edition-1/championship.html").includes("136/194")&&read("currency-only/reports/edition-1/championship.html").includes("143.5/194")&&read("currency-only/reports/edition-1/championship.html").includes("195/195 countries")&&(read("currency-only/reports/edition-1/championship.html").match(/<a href="batch\d\d.html">Batch /g)||[]).length===20,"Final championship summary");
+
 const runner="currency-only/tools/render-report.mjs";
 // ES-module syntax is verified by `node --check currency-only/tools/render-report.mjs` in CI.
 const dir=mkdtempSync(join(tmpdir(),"currency-only-format-"));
