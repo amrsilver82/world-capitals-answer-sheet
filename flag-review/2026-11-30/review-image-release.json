@@ -1,0 +1,69 @@
+{
+  "status": "eight_embedded_images_verified",
+  "source_commit": "e7a9e80052f56cd39ca5e0da272cf9f2ee6c29dc",
+  "verification": {
+    "status": "8_embedded_SVG_images_validated",
+    "images": [
+      {
+        "country": "BS",
+        "kind": "old",
+        "source": "flags/canonical/5cc918e5ad40.svg",
+        "bytes": 557,
+        "sha256": "1f179c39f296e5e3e062114d62fea394ff0ea487bd29cdffbe3837b7238d46dc"
+      },
+      {
+        "country": "BS",
+        "kind": "candidate",
+        "source": "flags/canonical/4802f5fa5ca8.svg",
+        "bytes": 190,
+        "sha256": "755d848c748929314a2135727dd82a4b97910ccdd60ec739bd46a2f77efb1396"
+      },
+      {
+        "country": "KR",
+        "kind": "old",
+        "source": "flags/canonical/6947eab2b390.svg",
+        "bytes": 1061,
+        "sha256": "7a6cd5b51d0e2841ed8b79b1147ad8a66cf3c09f6344d4a63b5e4413ffa5d15b"
+      },
+      {
+        "country": "KR",
+        "kind": "candidate",
+        "source": "flags/canonical/887b061d931f.svg",
+        "bytes": 570,
+        "sha256": "ae331ce967ae5717dd34ba72c22f25e52069e65534e1c05192eb8fd19c336859"
+      },
+      {
+        "country": "KP",
+        "kind": "old",
+        "source": "flags/canonical/ad1b713f16ec.svg",
+        "bytes": 783,
+        "sha256": "f79bc8b6502445b51fd6db4bb9b6fa9d49f7fbe00da77b6af4d052b6d9fec4d3"
+      },
+      {
+        "country": "KP",
+        "kind": "candidate",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_North_Korea_%28Naenara_Oct_2026%29.svg",
+        "bytes": 350,
+        "sha256": "0d8021dcac4c1977c37a64f6614081a782879489e0f85f47b37051bcecb8677e"
+      },
+      {
+        "country": "OM",
+        "kind": "old",
+        "source": "flags/canonical/8499213a70b3.svg",
+        "bytes": 16472,
+        "sha256": "683af75c029df0ca034ff2be91bb11afdf32f7da1e22a91f6f4bb5fdf53b10a5"
+      },
+      {
+        "country": "OM",
+        "kind": "candidate",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/Flag_of_Oman_2026.svg",
+        "bytes": 277135,
+        "sha256": "ca68793d367db97c586ef2aebe05cba35a4f2f0668cb43357bc7c9986562e45e"
+      }
+    ],
+    "flag_assets_modified": 0,
+    "approval_status": "none",
+    "championship": "halted"
+  },
+  "scope": "review only; zero flag or quiz modifications; no approval or restart"
+}
