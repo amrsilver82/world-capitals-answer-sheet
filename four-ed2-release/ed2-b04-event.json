@@ -1,0 +1,323 @@
+{
+  "engine": "four_v2",
+  "edition": 2,
+  "batch": 4,
+  "status": "complete",
+  "committed_questions": 40,
+  "records": [
+    {
+      "q": 31,
+      "asset": "flags/canonical/e26db95356b6.svg",
+      "country": "Kyrgyzstan",
+      "correct_capital": "Bishkek",
+      "correct_languages": "Kyrgyz; Russian",
+      "correct_currency": {
+        "name": "Kyrgystani Som",
+        "iso": "KGS"
+      },
+      "your": {
+        "country": "krgystan",
+        "capital": "beshkek",
+        "language": "krgyzi",
+        "currency": "som"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "independent",
+      "note": "Recognizable country, capital and language variants accepted."
+    },
+    {
+      "q": 32,
+      "asset": "flags/canonical/5e71c400262b.svg",
+      "country": "Suriname",
+      "correct_capital": "Paramaribo",
+      "correct_languages": "Dutch",
+      "correct_currency": {
+        "name": "Surinamese Dollar",
+        "iso": "SRD"
+      },
+      "your": {
+        "country": "suriname",
+        "capital": "parmaribo",
+        "language": "dutch",
+        "currency": "Dollar"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "independent",
+      "note": "Recognizable capital spelling accepted."
+    },
+    {
+      "q": 33,
+      "asset": "flags/canonical/68d0cf3d0cb4.svg",
+      "country": "Uruguay",
+      "correct_capital": "Montevideo",
+      "correct_languages": "Spanish",
+      "correct_currency": {
+        "name": "Uruguayan Peso",
+        "iso": "UYU"
+      },
+      "your": {
+        "country": "uruguay",
+        "capital": "montivedeo",
+        "language": "Spanish",
+        "currency": "Peso"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "independent",
+      "note": "Recognizable capital spelling accepted."
+    },
+    {
+      "q": 34,
+      "asset": "flags/canonical/2df04a720ebc.svg",
+      "country": "Lithuania",
+      "correct_capital": "Vilnius",
+      "correct_languages": "Lithuanian",
+      "correct_currency": {
+        "name": "Euro",
+        "iso": "EUR"
+      },
+      "your": {
+        "country": "lithuania",
+        "capital": "vilnius",
+        "language": "lithuanian",
+        "currency": "Euro"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "independent",
+      "note": ""
+    },
+    {
+      "q": 35,
+      "asset": "flags/canonical/dde825c30a92.svg",
+      "country": "Croatia",
+      "correct_capital": "Zagreb",
+      "correct_languages": "Croatian",
+      "correct_currency": {
+        "name": "Euro",
+        "iso": "EUR"
+      },
+      "your": {
+        "country": "croatia",
+        "capital": "zagreb",
+        "language": "croatian",
+        "currency": "Euro"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "independent",
+      "note": ""
+    },
+    {
+      "q": 36,
+      "asset": "flags/canonical/3b0b4a5a4f50.svg",
+      "country": "France",
+      "correct_capital": "Paris",
+      "correct_languages": "French",
+      "correct_currency": {
+        "name": "Euro",
+        "iso": "EUR"
+      },
+      "your": {
+        "country": "france",
+        "capital": "paris",
+        "language": "French",
+        "currency": "Euro"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "independent",
+      "note": ""
+    },
+    {
+      "q": 37,
+      "asset": "flags/canonical/f4ec87c09010.svg",
+      "country": "Tajikistan",
+      "correct_capital": "Dushanbe",
+      "correct_languages": "Tajik; Russian (interethnic)",
+      "correct_currency": {
+        "name": "Tajikistani Somoni",
+        "iso": "TJS"
+      },
+      "your": {
+        "country": "tajikistan",
+        "capital": "dushanbe",
+        "language": "tajiki",
+        "currency": "somani"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "independent",
+      "note": "Recognizable language and currency phonetic variants accepted."
+    },
+    {
+      "q": 38,
+      "asset": "flags/canonical/015a7442e386.svg",
+      "country": "Honduras",
+      "correct_capital": "Tegucigalpa",
+      "correct_languages": "Spanish",
+      "correct_currency": {
+        "name": "Honduran Lempira",
+        "iso": "HNL"
+      },
+      "your": {
+        "country": "honduras",
+        "capital": "tagliapaca",
+        "language": "Spanish",
+        "currency": "Don't know — give up (0 points)"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "wrong",
+      "note": "Capital phonetic variant accepted on first attempt. Currency Dollar → Peso → clue (seven letters, starts L, ends A, named after Indigenous leader resisting Spanish conquest) → gave up. Wrong, zero points."
+    },
+    {
+      "q": 39,
+      "asset": "flags/canonical/a48c8e88a1a1.svg",
+      "country": "Nigeria",
+      "correct_capital": "Abuja",
+      "correct_languages": "English",
+      "correct_currency": {
+        "name": "Nigerian Naira",
+        "iso": "NGN"
+      },
+      "your": {
+        "country": "nigeria",
+        "capital": "abuja",
+        "language": "English",
+        "currency": "nira"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "independent",
+      "note": "Recognizable currency phonetic variant accepted."
+    },
+    {
+      "q": 40,
+      "asset": "flags/canonical/ce2513ed9b9e.svg",
+      "country": "Iran",
+      "correct_capital": "Tehran",
+      "correct_languages": "Persian (Farsi)",
+      "correct_currency": {
+        "name": "Iranian Rial",
+        "iso": "IRR"
+      },
+      "your": {
+        "country": "iran",
+        "capital": "tahran",
+        "language": "persian",
+        "currency": "Riyal / Rial"
+      },
+      "flag_result": "independent",
+      "capital_result": "independent",
+      "language_result": "independent",
+      "currency_result": "independent",
+      "note": "Recognizable capital variant accepted."
+    }
+  ],
+  "batch_score": {
+    "flag": {
+      "denominator": 10,
+      "pure": 10,
+      "pure_plus_assisted": 10,
+      "independent": 10,
+      "assisted": 0,
+      "wrong": 0,
+      "cancelled": 0
+    },
+    "capital": {
+      "denominator": 10,
+      "pure": 10,
+      "pure_plus_assisted": 10,
+      "independent": 10,
+      "assisted": 0,
+      "wrong": 0,
+      "cancelled": 0
+    },
+    "language": {
+      "denominator": 10,
+      "pure": 10,
+      "pure_plus_assisted": 10,
+      "independent": 10,
+      "assisted": 0,
+      "wrong": 0,
+      "cancelled": 0
+    },
+    "currency": {
+      "denominator": 10,
+      "pure": 9,
+      "pure_plus_assisted": 9,
+      "independent": 9,
+      "assisted": 0,
+      "wrong": 1,
+      "cancelled": 0
+    },
+    "combined": {
+      "denominator": 40,
+      "pure": 39,
+      "pure_plus_assisted": 39,
+      "independent": 39,
+      "assisted": 0,
+      "wrong": 1,
+      "cancelled": 0
+    }
+  },
+  "cumulative": {
+    "flag": {
+      "denominator": 40,
+      "pure": 40,
+      "pure_plus_assisted": 40,
+      "independent": 40,
+      "assisted": 0,
+      "wrong": 0,
+      "cancelled": 0
+    },
+    "capital": {
+      "denominator": 40,
+      "pure": 40,
+      "pure_plus_assisted": 40,
+      "independent": 40,
+      "assisted": 0,
+      "wrong": 0,
+      "cancelled": 0
+    },
+    "language": {
+      "denominator": 40,
+      "pure": 40,
+      "pure_plus_assisted": 40,
+      "independent": 40,
+      "assisted": 0,
+      "wrong": 0,
+      "cancelled": 0
+    },
+    "currency": {
+      "denominator": 40,
+      "pure": 36,
+      "pure_plus_assisted": 36,
+      "independent": 36,
+      "assisted": 0,
+      "wrong": 4,
+      "cancelled": 0
+    },
+    "combined": {
+      "denominator": 160,
+      "pure": 156,
+      "pure_plus_assisted": 156,
+      "independent": 156,
+      "assisted": 0,
+      "wrong": 4,
+      "cancelled": 0
+    }
+  }
+}
