@@ -4,6 +4,58 @@
   "policy": "owner_approved_manifest_only",
   "manifest": "flag-review/approved-flag-manifest.json",
   "batches": {
+    "10": [
+      {
+        "q": 91,
+        "path": "flags/canonical/be54ef21dcf8.svg",
+        "sha": "be54ef21dcf8feabeb6b65cc7f3225f495967512"
+      },
+      {
+        "q": 92,
+        "path": "flags/canonical/3b7c8fcfd965.svg",
+        "sha": "dadcc9be41adba9792c667146f3a247d4e4dfe6f"
+      },
+      {
+        "q": 93,
+        "path": "flags/canonical/5fa2d2440d5b.svg",
+        "sha": "5fa2d2440d5bfc07bf7863c6c8cbb9648053cc0a"
+      },
+      {
+        "q": 94,
+        "path": "flags/canonical/1143c15d91c2.svg",
+        "sha": "1143c15d91c200bf0b06b922a2deb554c14617de"
+      },
+      {
+        "q": 95,
+        "path": "flags/canonical/42b4dee2b8cc.svg",
+        "sha": "42b4dee2b8ccb00e6dc5817cae1e73e18d1ab46a"
+      },
+      {
+        "q": 96,
+        "path": "flags/canonical/fa554bf93b48.svg",
+        "sha": "fa554bf93b48f44d801c1265a6a8dfe7c883f605"
+      },
+      {
+        "q": 97,
+        "path": "flags/canonical/6403dcfb034c.svg",
+        "sha": "6403dcfb034ce8417a44f3a0859665f32577ed67"
+      },
+      {
+        "q": 98,
+        "path": "flags/canonical/7b7e77aad4a5.svg",
+        "sha": "7b7e77aad4a512ca0f47d050f6c89d627a47d352"
+      },
+      {
+        "q": 99,
+        "path": "flags/canonical/a07baf75b40f.svg",
+        "sha": "a07baf75b40f2cbd4fc060ecf2043590c63146d1"
+      },
+      {
+        "q": 100,
+        "path": "flags/canonical/d81b16c23d44.svg",
+        "sha": "d81b16c23d446934aa0876086d8b1abeea833f9c"
+      }
+    ],
     "01": [
       {
         "q": 1,
