@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "engine": "currency_redemption_v1",
+  "edition": 1,
+  "round_id": "currency-redemption-r1",
+  "title": "Currency Redemption — Round 1",
+  "preview_only": false,
+  "scoring_enabled": true,
+  "stage": "initial",
+  "batch": 1,
+  "total_batches": 5,
+  "total_countries": 46,
+  "question_count": 10,
+  "start_question": 1,
+  "end_question": 10,
+  "questions": [
+    {
+      "n": 1,
+      "asset": "./flags/canonical/4cfa0ccae0cc.svg"
+    },
+    {
+      "n": 2,
+      "asset": "./flags/canonical/1143c15d91c2.svg"
+    },
+    {
+      "n": 3,
+      "asset": "./flags/canonical/a7d52f2cb41c.svg"
+    },
+    {
+      "n": 4,
+      "asset": "./flags/canonical/1ac7f0c41bae.svg"
+    },
+    {
+      "n": 5,
+      "asset": "./flags/canonical/1ffa9cd381bd.svg"
+    },
+    {
+      "n": 6,
+      "asset": "./flags/canonical/bd532cc95767.svg"
+    },
+    {
+      "n": 7,
+      "asset": "./flags/canonical/ff75eebc62ca.svg"
+    },
+    {
+      "n": 8,
+      "asset": "./flags/canonical/407ace8a6d9d.svg"
+    },
+    {
+      "n": 9,
+      "asset": "./flags/canonical/345a2acbca3b.svg"
+    },
+    {
+      "n": 10,
+      "asset": "./flags/canonical/9b63c0a494ce.svg"
+    }
+  ]
+}

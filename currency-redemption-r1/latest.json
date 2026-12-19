@@ -1,0 +1,18 @@
+{
+  "engine": "currency_redemption_v1",
+  "edition": 1,
+  "round_id": "currency-redemption-r1",
+  "status": "active",
+  "batch": 1,
+  "start_question": 1,
+  "end_question": 10,
+  "question_count": 10,
+  "total_countries": 46,
+  "total_batches": 5,
+  "quiz": "currency-redemption-r1/batch01.html",
+  "state": "currency-redemption-r1/states/r1-b01-initial.json",
+  "completed_questions": 0,
+  "completed_batches": 0,
+  "scoring_enabled": true,
+  "approved_flag_manifest": "flag-review/approved-flag-manifest.json"
+}
