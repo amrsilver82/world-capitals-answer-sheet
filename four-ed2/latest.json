@@ -1,18 +1,21 @@
 {
   "engine": "four_v2",
   "edition": 2,
-  "status": "active",
+  "status": "complete",
   "batch": 20,
   "start_question": 191,
   "end_question": 195,
   "question_count": 5,
-  "quiz": "four-ed2/batch20.html",
+  "quiz": null,
   "sample": "four-ed2/sample.html",
-  "state": "four-ed2/states/ed2-b20-initial.json",
-  "completed_questions": 190,
-  "completed_batches": 19,
-  "scoring_enabled": true,
+  "state": null,
+  "completed_questions": 195,
+  "completed_batches": 20,
+  "scoring_enabled": false,
   "owner_approval_required": false,
   "approved_flag_manifest": "flag-review/approved-flag-manifest.json",
-  "report": "four-ed2/reports/edition-2/batch19.html"
+  "report": "four-ed2/reports/edition-2/batch20.html",
+  "championship": "four-ed2/reports/edition-2/championship.html",
+  "score_pure_combined": 743,
+  "score_pure_plus_assisted_combined": 747.5
 }
