@@ -524,6 +524,33 @@
         "sha": "2abc969f77b3fce2ae8ef6391954434dd6df4612"
       }
     ],
+    "20": [
+      {
+        "q": 191,
+        "path": "flags/canonical/5ed4f898912f.svg",
+        "sha": "5ed4f898912f4a2078e80372f611c327635627ff"
+      },
+      {
+        "q": 192,
+        "path": "flags/canonical/9513db2bdb77.svg",
+        "sha": "9513db2bdb776e18f473fe69c3566ccce88ef827"
+      },
+      {
+        "q": 193,
+        "path": "flags/canonical/614e54e95f3a.svg",
+        "sha": "614e54e95f3ac6017e40558f227182e4bf0c3b2e"
+      },
+      {
+        "q": 194,
+        "path": "flags/canonical/a61df2468442.svg",
+        "sha": "a61df24684424f9b4a433f8e7b1463b41054f430"
+      },
+      {
+        "q": 195,
+        "path": "flags/canonical/9b63c0a494ce.svg",
+        "sha": "9b63c0a494ce767d26d4b6ad1bef43a812635086"
+      }
+    ],
     "01": [
       {
         "q": 1,
