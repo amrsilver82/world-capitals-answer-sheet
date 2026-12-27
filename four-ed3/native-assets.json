@@ -1,0 +1,60 @@
+{
+  "schema_version": 2,
+  "engine": "four_v3",
+  "policy": "owner_approved_manifest_only",
+  "manifest": "flag-review/approved-flag-manifest.json",
+  "batches": {
+    "01": [
+      {
+        "q": 1,
+        "path": "flags/canonical/5859339fb06a.svg",
+        "sha": "5859339fb06a5e78a2a60ec18f517723ccc503ed"
+      },
+      {
+        "q": 2,
+        "path": "flags/canonical/a07baf75b40f.svg",
+        "sha": "a07baf75b40f2cbd4fc060ecf2043590c63146d1"
+      },
+      {
+        "q": 3,
+        "path": "flags/canonical/c9b23b4988b3.svg",
+        "sha": "c9b23b4988b326e10be7508e91919fd1d29ec852"
+      },
+      {
+        "q": 4,
+        "path": "flags/canonical/b0de0a66401f.svg",
+        "sha": "b0de0a66401fe81f76a73ae7a285a6ab2437e5ab"
+      },
+      {
+        "q": 5,
+        "path": "flags/canonical/68d0cf3d0cb4.svg",
+        "sha": "68d0cf3d0cb45cf484ffa1747e597c5113503e5a"
+      },
+      {
+        "q": 6,
+        "path": "flags/canonical/47a0be9df6fd.svg",
+        "sha": "47a0be9df6fdd8f4ee251fa54a6ed890c01bb85b"
+      },
+      {
+        "q": 7,
+        "path": "flags/canonical/81e8d465a55d.svg",
+        "sha": "81e8d465a55dd4b32b21938c5330d269b5c60227"
+      },
+      {
+        "q": 8,
+        "path": "flags/canonical/277033a3c63a.svg",
+        "sha": "277033a3c63a7fab8a2138d618d02d76f5e57005"
+      },
+      {
+        "q": 9,
+        "path": "flags/canonical/3fa44bd09d3a.svg",
+        "sha": "3fa44bd09d3aa8b6d315d96836c0f5d7b8c983f9"
+      },
+      {
+        "q": 10,
+        "path": "flags/canonical/bab95f2ae6e9.svg",
+        "sha": "bab95f2ae6e95d7f3e5ca5cb50f528a8c9cf2a65"
+      }
+    ]
+  }
+}
