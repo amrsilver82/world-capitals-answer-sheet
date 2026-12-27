@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "engine": "four_v3",
+  "edition": 3,
+  "title": "World Flags + Capitals + Languages + Currencies — Edition 3",
+  "total_countries": 195,
+  "total_batches": 20,
+  "batch_size": 10,
+  "last_batch_count": 5,
+  "total_components": 780,
+  "language_options": [
+    "English",
+    "French",
+    "Arabic",
+    "Spanish",
+    "Portuguese",
+    "German",
+    "Italian",
+    "Russian"
+  ],
+  "currency_options": [
+    "Dollar",
+    "Euro",
+    "Franc",
+    "Peso",
+    "Pound",
+    "Dinar",
+    "Rupee",
+    "Shilling",
+    "Riyal / Rial",
+    "Krone / Krona"
+  ],
+  "extra_actions": [
+    "Other — type answer",
+    "Clue — request a hint",
+    "Don't know — give up (0 points)"
+  ],
+  "autocomplete": false,
+  "spellcheck": false,
+  "short_and_phonetic_accepted": true,
+  "current_currency_only": true,
+  "capital_policy": "Preserve established historical/alternative and multi-capital acceptance; reveal current official capital; no new strict-capital-only rule without explicit approval.",
+  "language_policy": "One valid language under previous accepted official/national/widely spoken language rules; identical eight-item dropdown; all other valid languages typed via Other.",
+  "scoring": {
+    "independent": 1,
+    "assisted": 0.5,
+    "wrong": 0,
+    "cancelled_excluded": true
+  },
+  "draft": "browser local only",
+  "sample_url": "https://amrsilver82.github.io/world-capitals-answer-sheet/four-ed3/sample.html",
+  "quiz_url_pattern": "https://amrsilver82.github.io/world-capitals-answer-sheet/four-ed3/batchNN.html",
+  "report_url_pattern": "https://amrsilver82.github.io/world-capitals-answer-sheet/four-ed3/reports/edition-3/batchNN.html",
+  "final_summary_url": "https://amrsilver82.github.io/world-capitals-answer-sheet/four-ed3/reports/edition-3/championship.html",
+  "mandatory_urls": "Priority 1: immediately after successful atomic private scoring commit, first user-visible content is both direct clickable Markdown URLs (results then next quiz), before tables or further publication work. Same response includes full review. Pending/failed deployment labelled accurately; never mark presented or live before verification. Final batch results URL only, optional summary, no next quiz. Never require another prompt or substitute buttons.",
+  "flag_policy": "Only exact owner-approved manifest assets; no automatic artwork replacements; permanent review format docs/FLAG_OWNER_APPROVAL_FORMAT.json; owner authorizes launch separately.",
+  "launch_status": "prepared_awaiting_owner_flag_audit_and_launch_approval",
+  "approved_flag_manifest": "flag-assets/APPROVED_MANIFEST.json",
+  "flag_review_url": "https://amrsilver82.github.io/world-capitals-answer-sheet/flag-review/2026-11-30/owner-approval-png.html",
+  "flag_review_image_sheet_url": "https://amrsilver82.github.io/world-capitals-answer-sheet/flag-review/2026-11-30/review-png/all-four-flags.png",
+  "approved_flag_public_manifest": "flag-review/approved-flag-manifest.json",
+  "completed_batch_response_order": [
+    "direct_results_url",
+    "direct_next_quiz_url_except_final",
+    "full_13_column_review",
+    "this_batch_six_metric_table",
+    "cumulative_six_metric_table",
+    "championship_progress",
+    "commit_links_and_deployment_status"
+  ],
+  "url_delivery_gate": "private_scoring_commit_success_not_publication",
+  "retry_flag_policy": "Every unresolved retry or assisted clue displays the exact original approved frozen flag inline at maximum 144px preserving native aspect ratio, no redraw, crop, substitute or disclosure beyond permitted rules. If exact rendering cannot be verified, disclose instead."
+}

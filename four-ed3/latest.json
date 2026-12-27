@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "engine": "four_v3",
+  "edition": 3,
+  "status": "prepared_awaiting_owner_approval",
+  "batch": null,
+  "total_countries": 195,
+  "total_batches": 20,
+  "completed_questions": 0,
+  "completed_batches": 0,
+  "scoring_enabled": false,
+  "quiz": null,
+  "state": null,
+  "sample": "four-ed3/sample.html",
+  "approved_flag_manifest": "flag-review/approved-flag-manifest.json"
+}
