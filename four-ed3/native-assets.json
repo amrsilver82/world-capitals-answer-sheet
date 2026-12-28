@@ -159,6 +159,58 @@
         "path": "flags/canonical/1abc95ebadd9.svg",
         "sha": "1abc95ebadd9922de981c8b697189d5d355fff16"
       }
+    ],
+    "04": [
+      {
+        "q": 31,
+        "path": "flags/canonical/f8463fe03de3.svg",
+        "sha": "f8463fe03de33bd422b0b70d2befbc49d2b896d8"
+      },
+      {
+        "q": 32,
+        "path": "flags/canonical/e1e6ddb159fd.svg",
+        "sha": "e1e6ddb159fdbc9bd8238e7b67e551b1d785200e"
+      },
+      {
+        "q": 33,
+        "path": "flags/canonical/f7ade74c4493.svg",
+        "sha": "f7ade74c4493e896dc0e3f6f4138f2a84637b657"
+      },
+      {
+        "q": 34,
+        "path": "flags/canonical/0c3c42fc7f4d.svg",
+        "sha": "0c3c42fc7f4ddc7a318c262b601fb599e5a39a78"
+      },
+      {
+        "q": 35,
+        "path": "flags/canonical/1143c15d91c2.svg",
+        "sha": "1143c15d91c200bf0b06b922a2deb554c14617de"
+      },
+      {
+        "q": 36,
+        "path": "flags/canonical/953646f933ed.svg",
+        "sha": "953646f933edb473e2e65d352fd237b242c87d13"
+      },
+      {
+        "q": 37,
+        "path": "flags/canonical/520eee5c7c1f.svg",
+        "sha": "520eee5c7c1f005c971bd114302f9cb0b844e8fa"
+      },
+      {
+        "q": 38,
+        "path": "flags/canonical/bd532cc95767.svg",
+        "sha": "bd532cc95767d7ac0ef4a4fb0a420f34781b68e1"
+      },
+      {
+        "q": 39,
+        "path": "flags/canonical/b3a8deae1f4b.svg",
+        "sha": "b3a8deae1f4b65408c62431f9a2fc3b0d369a330"
+      },
+      {
+        "q": 40,
+        "path": "flags/canonical/2df04a720ebc.svg",
+        "sha": "2df04a720ebc2689efde1cfc24e71d52b7f05a7d"
+      }
     ]
   }
 }
